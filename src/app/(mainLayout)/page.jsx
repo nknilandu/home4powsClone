@@ -1,11 +1,13 @@
 import Image from "next/image";
 import React from "react";
 import Container from "../components/shared/Container";
+import Newsletter from "../components/shared/home/Newsletter";
 
 const HomePage = () => {
   return (
-    <div className="mt-5">
-      <Container>HomePage</Container>
+    <div className="">
+      <div>HomePage</div>
+      <Newsletter></Newsletter>
     </div>
   );
 };
