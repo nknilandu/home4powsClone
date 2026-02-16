@@ -18,13 +18,9 @@ const Newsletter = () => {
   return (
     <section className="relative overflow-hidden">
       {/* Background accents */}
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-20 -right-20 h-44 w-44 sm:h-64 sm:w-64 lg:h-72 lg:w-72 rounded-full bg-accent/15 blur-3xl" />
-        <div className="absolute -bottom-20 -left-20 h-44 w-44 sm:h-64 sm:w-64 lg:h-72 lg:w-72 rounded-full bg-primary/15 blur-3xl" />
-      </div>
 
-      <div className="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-14">
-        <div className="relative rounded-3xl border border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)]">
+      <div className="py-8 sm:py-12 lg:py-14">
+        <div className="relative rounded-3xl border border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
           {/* Top strip */}
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-border px-4 sm:px-6 py-4">
             <div className="flex items-center gap-2 text-primary min-w-0">

@@ -174,13 +174,8 @@ const Testimonials = () => {
 
   return (
     <section className="relative overflow-hidden">
-      {/* accents */}
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-24 -right-24 h-60 w-60 sm:h-80 sm:w-80 rounded-full bg-accent/15 blur-3xl" />
-        <div className="absolute -bottom-24 -left-24 h-60 w-60 sm:h-80 sm:w-80 rounded-full bg-primary/15 blur-3xl" />
-      </div>
 
-      <div className="max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 py-10 sm:py-14">
+      <div className="py-10 sm:py-12">
         <div className="rounded-3xl border border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
           {/* header */}
           <div className="border-b border-border px-4 sm:px-6 py-5">
@@ -191,7 +186,8 @@ const Testimonials = () => {
             <div className="mt-2 flex items-start sm:items-center justify-between gap-4">
               <div className="min-w-0">
                 <h2 className="text-[clamp(22px,3vw,34px)] font-bold text-foreground leading-tight">
-                  What adopters say about Home4Paws
+                  What <span className="text-accent">adopters</span> say about
+                  Home4Paws
                 </h2>
               </div>
 
