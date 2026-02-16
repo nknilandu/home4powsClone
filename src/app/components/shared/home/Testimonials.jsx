@@ -191,7 +191,8 @@ const Testimonials = () => {
             <div className="mt-2 flex items-start sm:items-center justify-between gap-4">
               <div className="min-w-0">
                 <h2 className="text-[clamp(22px,3vw,34px)] font-bold text-foreground leading-tight">
-                  What adopters say about Home4Paws
+                  What <span className="text-accent">adopters</span> say about
+                  Home4Paws
                 </h2>
               </div>
 
