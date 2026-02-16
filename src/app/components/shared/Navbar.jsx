@@ -45,7 +45,9 @@ const Navbar = () => {
               <div className="px-3 py-4">
                 <Link
                   href="/login"
-                  className="block w-full px-5 py-2 bg-linear-to-r from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 text-white font-medium rounded-lg text-center text-base transition-all shadow-md hover:shadow-indigo-500/30 border"
+                  className="block w-full px-5 py-2  bg-linear-to-r from-[#ff8870] to-[#ff5634]
+              hover:from-[#f16a4f] hover:to-[#ff4520]
+                   text-white font-medium rounded-lg text-center text-base transition-all shadow-md hover:shadow-indigo-500/30 border"
                   onClick={() => setIsOpen(false)}
                 >
                   Login
@@ -95,15 +97,17 @@ const Navbar = () => {
                 About
               </Link>
 
-              <div className="px-3 py-4">
+              <button className="px-3 py-4">
                 <Link
                   href="/login"
-                  className="block w-full px-5 py-2 bg-linear-to-r from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 text-white font-medium rounded-lg text-center text-base transition-all shadow-md hover:shadow-indigo-500/30 border"
+                  className="block w-full px-5 py-2  bg-linear-to-r from-[#ff8870] to-[#ff5634]
+                           hover:from-[#f16a4f] hover:to-[#ff4520]
+                           text-white font-medium rounded-lg text-center text-base transition-all shadow-md hover:shadow-indigo-500/30 border"
                   onClick={() => setIsOpen(false)}
                 >
                   Login
                 </Link>
-              </div>
+              </button>
             </div>
           </div>
         )}
