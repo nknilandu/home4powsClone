@@ -20,8 +20,8 @@ const Navbar = () => {
 
               <Link
                 href="/"
-                className=" font-bold bg-linear-to-r from-indigo-600 to-blue-600 
-              hover:from-indigo-700 hover:to-blue-700
+                className=" font-bold bg-linear-to-r from-[#ff8870] to-[#ff5634]
+              hover:from-[#f16a4f] hover:to-[#ff4520]
                 bg-clip-text text-transparent  text-2xl tracking-tight"
               >
                 Home4Paws
