@@ -10,9 +10,9 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/pagination";
 
-import img1 from "../../../assets/bannerImg/slider_1_img.jpeg";
-import img2 from "../../../assets/bannerImg/slider_2_img.jpg";
-import img3 from "../../../assets/bannerImg/slider_3_img.png";
+import img1 from "../../assets/bannerImg/slider_1_img.jpeg";
+import img2 from "../../assets/bannerImg/slider_2_img.jpg";
+import img3 from "../../assets/bannerImg/slider_3_img.png";
 
 const Banner = () => {
   const banner = [

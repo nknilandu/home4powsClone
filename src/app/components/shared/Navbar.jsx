@@ -69,9 +69,9 @@ const Navbar = () => {
 
               <Link
                 className="text-muted hover:text-primary transition"
-                href="/list"
+                href="/view-all-pets"
               >
-                Explore List
+                View all Pets
               </Link>
 
               <Link
