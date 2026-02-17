@@ -78,7 +78,7 @@ const Banner = () => {
           >
             {banner.map((item, index) => (
               <SwiperSlide key={index}>
-                <div className="relative overflow-hidden min-h-[300px] sm:min-h-[380px] lg:min-h-[460px]">
+                <div className="relative overflow-hidden min-h-75 sm:min-h-95 lg:min-h-115">
                   <Image
                     src={item.imgLocation}
                     alt={item.title}
@@ -88,8 +88,8 @@ const Banner = () => {
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 1200px"
                   />
 
-                  <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/70 to-transparent" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-background/55 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-linear-to-r from-background/95 via-background/70 to-transparent" />
+                  <div className="absolute inset-0 bg-linear-to-t from-background/55 via-transparent to-transparent" />
 
                   <div className="relative h-full">
                     <div className="sm:px-8  py-8 sm:py-10 lg:py-12 h-full flex items-center">
@@ -132,7 +132,7 @@ const Banner = () => {
                     </div>
                   </div>
 
-                  <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-accent/10 to-transparent" />
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-linear-to-t from-accent/10 to-transparent" />
                 </div>
               </SwiperSlide>
             ))}

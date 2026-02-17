@@ -1,17 +1,21 @@
 import Image from "next/image";
 import React from "react";
 import Container from "../components/shared/Container";
-import Newsletter from "../components/shared/home/Newsletter";
-import Testimonials from "../components/shared/home/Testimonials";
-import Banner from "../components/shared/home/Banner";
+import Newsletter from "../components/home/Newsletter";
+import Testimonials from "../components/home/Testimonials";
+import Banner from "../components/home/Banner";
+import FeaturedPets from "../components/home/FeaturedPets";
+import WhyAdopPets from "../components/shared/home/WhyAdopPets";
 
 const HomePage = () => {
   return (
     <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
       {/* <div>HomePage</div> */}
       <Banner></Banner>
-      <Testimonials></Testimonials>
+      <FeaturedPets></FeaturedPets>
+      <WhyAdopPets></WhyAdopPets>
       <Newsletter></Newsletter>
+      <Testimonials></Testimonials>
     </div>
   );
 };

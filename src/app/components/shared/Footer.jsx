@@ -135,8 +135,8 @@ const Footer = () => {
 
       {/* Decorative blurred orbs for extra depth */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-20 left-20 w-70 h-70 bg-gold/20 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-20 right-20 w-80 h-70 bg-gold/20 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute top-20 left-20 w-50 h-50 bg-gold/20 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute bottom-10 right-20 w-50 h-50 bg-gold/20 rounded-full blur-3xl animate-pulse"></div>
       </div>
     </footer>;
 };
