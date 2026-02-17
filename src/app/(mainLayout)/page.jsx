@@ -9,6 +9,7 @@ import WhyAdopPets from "../components/shared/home/WhyAdopPets";
 import Category from "../components/shared/home/Category";
 import Vaccination from "../components/shared/home/Vaccination";
 import PetsFood from "../components/shared/home/PetsFood";
+import PetsImpact from "../components/shared/home/PetsImpact";
 
 const HomePage = () => {
   return (
@@ -19,6 +20,7 @@ const HomePage = () => {
       <Category></Category>
       <FeaturedPets></FeaturedPets>
       <Vaccination></Vaccination>
+      <PetsImpact></PetsImpact>
       <PetsFood></PetsFood>
       <Testimonials></Testimonials>
       <Newsletter></Newsletter>
