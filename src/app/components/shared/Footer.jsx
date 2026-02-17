@@ -9,7 +9,7 @@ import Logo from "./Logo";
 const Footer = () => {
   return <footer className="relative overflow-hidden">
       {/* Subtle background overlay for depth */}
-      <div className="absolute inset-0 bg-black/40 backdrop-blur-sm"></div>
+      <div className="absolute inset-0 bg-[#07121a] backdrop-blur-sm"></div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-8 py-16">
         {/* Main Footer Content - Glass Card Style */}
