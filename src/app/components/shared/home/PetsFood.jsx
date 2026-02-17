@@ -21,7 +21,7 @@ const PetsFood = () => {
     {/* Cards */}
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
 
-      <div className="p-8 rounded-3xl border border-border bg-surface shadow-lg text-center hover:bg-surface-2/30 cursor-pointer transition">
+      <div className="p-8 rounded-3xl border border-border bg-surface shadow-lg text-center hover:bg-surface-2/30 cursor-pointer hover:-translate-y-2 duration-300 transition">
         <div className="text-5xl mb-4">🐶</div>
         <h3 className="text-xl font-semibold text-foreground mb-3">
           Dog Nutrition
@@ -31,7 +31,7 @@ const PetsFood = () => {
         </p>
       </div>
 
-      <div className="p-8 rounded-3xl border border-border bg-surface shadow-lg text-center hover:bg-surface-2/30 cursor-pointer transition">
+      <div className="p-8 rounded-3xl border border-border bg-surface shadow-lg text-center hover:bg-surface-2/30 cursor-pointer hover:-translate-y-2 duration-300 transition">
         <div className="text-5xl mb-4">🐱</div>
         <h3 className="text-xl font-semibold text-foreground mb-3">
           Cat Nutrition
@@ -41,7 +41,7 @@ const PetsFood = () => {
         </p>
       </div>
 
-      <div className="p-8 rounded-3xl border border-border bg-surface shadow-lg text-center hover:bg-surface-2/30 cursor-pointer transition">
+      <div className="p-8 rounded-3xl border border-border bg-surface shadow-lg text-center hover:bg-surface-2/30 cursor-pointer hover:-translate-y-2 duration-300 transition">
         <div className="text-5xl mb-4">🦜</div>
         <h3 className="text-xl font-semibold text-foreground mb-3">
           Bird Feed
@@ -51,7 +51,7 @@ const PetsFood = () => {
         </p>
       </div>
 
-      <div className="p-8 rounded-3xl border border-border bg-surface shadow-lg text-center hover:bg-surface-2/30 cursor-pointer transition">
+      <div className="p-8 rounded-3xl border border-border bg-surface shadow-lg text-center hover:bg-surface-2/30 cursor-pointer hover:-translate-y-2 duration-300 transition">
         <div className="text-5xl mb-4">🐠</div>
         <h3 className="text-xl font-semibold text-foreground mb-3">
           Fish Food
