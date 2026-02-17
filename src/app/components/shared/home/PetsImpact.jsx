@@ -22,7 +22,7 @@ const PetsImpact = () => {
     <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
 
       {/* Emotional Support */}
-      <div className="p-8 rounded-3xl border border-border bg-surface/30 shadow-lg hover:bg-surface-2 transition text-center">
+      <div className="p-8 hover:-translate-y-2 duration- cursor-pointer rounded-3xl border border-border bg-surface/30 shadow-lg hover:bg-surface-2 transition text-center">
         <div className="text-5xl mb-4">❤️</div>
         <h3 className="text-xl font-semibold text-foreground mb-3">
           Emotional Support
@@ -34,7 +34,7 @@ const PetsImpact = () => {
       </div>
 
       {/* Health Benefits */}
-      <div className="p-8 rounded-3xl border border-border bg-surface/30 shadow-lg hover:bg-surface-2 transition text-center">
+      <div className="p-8 hover:-translate-y-2 duration-300 cursor-pointer rounded-3xl border border-border bg-surface/30 shadow-lg hover:bg-surface-2 transition text-center">
         <div className="text-5xl mb-4">🏃‍♂️</div>
         <h3 className="text-xl font-semibold text-foreground mb-3">
           Health & Activity
@@ -46,7 +46,7 @@ const PetsImpact = () => {
       </div>
 
       {/* Social Impact */}
-      <div className="p-8 rounded-3xl border border-border bg-surface/30 shadow-lg hover:bg-surface-2 transition text-center">
+      <div className="p-8 hover:-translate-y-2 duration-300 cursor-pointer rounded-3xl border border-border bg-surface/30 shadow-lg hover:bg-surface-2 transition text-center">
         <div className="text-5xl mb-4">🤝</div>
         <h3 className="text-xl font-semibold text-foreground mb-3">
           Social Connection
@@ -58,7 +58,7 @@ const PetsImpact = () => {
       </div>
 
       {/* Responsibility & Awareness */}
-      <div className="p-8 rounded-3xl border border-border bg-surface/30 shadow-lg hover:bg-surface-2 transition text-center">
+      <div className="p-8 hover:-translate-y-2 duration-300 cursor-pointer rounded-3xl border border-border bg-surface/30 shadow-lg hover:bg-surface-2 transition text-center">
         <div className="text-5xl mb-4">🌍</div>
         <h3 className="text-xl font-semibold text-foreground mb-3">
           Responsibility & Awareness
