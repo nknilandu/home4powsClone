@@ -21,11 +21,11 @@ const WhyAdopPets = () => {
           {/* Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             {/* Card 1 */}
-            <div className="group p-8 rounded-3xl border border-border bg-surface/20 hover:bg-surface-2/30 transition shadow-lg">
-              <div className="w-14 h-14 rounded-2xl bg-accent/10 flex items-center justify-center text-accent text-2xl mb-6 group-hover:scale-110 transition">
+            <div className="group p-8 rounded-3xl border border-border bg-surface/20 hover:bg-surface-2/30 hover:-translate-y-3 duration-300 transition shadow-lg">
+              <div className="w-14 h-14 rounded-2xl bg-accent/10 flex items-center justify-center text-accent text-2xl mb-6 group-hover:scale-110 transition animate-pulse">
                 ❤️
               </div>
-              <h3 className="text-xl font-semibold text-foreground mb-4">
+              <h3 className="text-xl font-semibold text-primary mb-4">
                 Save a Life
               </h3>
               <p className="text-muted leading-relaxed">
@@ -36,11 +36,11 @@ const WhyAdopPets = () => {
             </div>
 
             {/* Card 2 */}
-            <div className="group p-8 rounded-3xl border border-border bg-surface/20 hover:bg-surface-2/30 transition shadow-lg">
-              <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center text-primary text-2xl mb-6 group-hover:scale-110 transition">
+            <div className="group p-8 rounded-3xl border border-border bg-surface/20 hover:bg-surface-2/30 hover:-translate-y-3 duration-300 transition shadow-lg">
+              <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center text-primary text-2xl mb-6 group-hover:scale-110 transition animate-pulse">
                 🏠
               </div>
-              <h3 className="text-xl font-semibold text-foreground mb-4">
+              <h3 className="text-xl font-semibold text-primary mb-4">
                 Fight Homelessness
               </h3>
               <p className="text-muted leading-relaxed">
@@ -50,11 +50,11 @@ const WhyAdopPets = () => {
             </div>
 
             {/* Card 3 */}
-            <div className="group p-8 rounded-3xl border border-border bg-surface/20 hover:bg-surface-2/30 transition shadow-lg">
-              <div className="w-14 h-14 rounded-2xl bg-gold/10 flex items-center justify-center text-gold text-2xl mb-6 group-hover:scale-110 transition">
+            <div className="group p-8 rounded-3xl border border-border bg-surface/20 hover:bg-surface-2/30 hover:-translate-y-3 transition duration-300 shadow-lg">
+              <div className="w-14 h-14 rounded-2xl bg-gold/10 flex items-center justify-center text-gold text-2xl mb-6 group-hover:scale-110 transition animate-pulse">
                 🤝
               </div>
-              <h3 className="text-xl font-semibold text-foreground mb-4">
+              <h3 className="text-xl font-semibold text-primary mb-4">
                 Unconditional Love
               </h3>
               <p className="text-muted leading-relaxed">
@@ -68,12 +68,14 @@ const WhyAdopPets = () => {
           <div className="mt-20 text-center">
             <Link 
               href="/view-all-pets"
-              className="inline-block animate-bounce px-8 py-4 rounded-2xl bg-accent/90 text-background font-semibold hover:bg-accent-2 transition shadow-lg"
+              className="inline-block animate-bounce px-8 py-4 rounded-2xl bg-accent/90 text-background font-semibold hover:bg-accent-2 transition shadow-lg hover:animate-none"
             >
               Explore Pets for Adoption
             </Link>
           </div>
         </div>
+
+        {/* parallax glowing effect lagle diye niben */}
 
         {/* Soft Background Glow */}
         {/* <div className="absolute top-10 left-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
