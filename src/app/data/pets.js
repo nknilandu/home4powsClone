@@ -9,11 +9,68 @@ export const PETS = [
     age: "Young",
     location: "Dhaka",
     vaccinated: true,
+    neutered: true,
     status: "Available",
     gender: "Female",
+    color: "Silver Gray",
+    weight: "3.4 kg",
     image:
       "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1519052537078-e6302a4968d4?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1516972810927-80185027ca84?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1511275539165-cc46b1ee89bf?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Luna is gentle, calm, and loves quiet cuddles. She’s playful but well-mannered and adapts quickly to indoor homes.",
+    health:
+      "Vaccinated, dewormed, and vet-checked. Litter trained. No known allergies. Feeding: 2 meals/day.",
+    shelter: {
+      name: "Home4Paws Rescue Center",
+      phone: "+880 17XX-XXXXXX",
+      email: "home4paws.rescue@gmail.com",
+      since: "2022",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Indoor friendly",
+      "Litter trained",
+      "Calm temperament",
+      "Friendly with kids",
+      "Health notes included",
+    ],
+    rules: [
+      "Valid ID required",
+      "Home visit may be requested",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.7,
+      count: 56,
+      breakdown: { 5: 40, 4: 12, 3: 3, 2: 1, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Nabila Rahman",
+        role: "Adopter",
+        rating: 5,
+        text: "Very smooth adoption process. Luna’s profile was accurate and the shelter team was helpful.",
+        avatar: "https://i.pravatar.cc/120?img=20",
+        date: "Dec 2025",
+      },
+      {
+        name: "Siam Hasan",
+        role: "Adopter",
+        rating: 4,
+        text: "Everything was organized. Loved the health notes and clear communication.",
+        avatar: "https://i.pravatar.cc/120?img=32",
+        date: "Nov 2025",
+      },
+    ],
   },
+
   {
     id: "p2",
     name: "Milo",
@@ -22,11 +79,68 @@ export const PETS = [
     age: "Adult",
     location: "Chattogram",
     vaccinated: true,
+    neutered: true,
     status: "Available",
     gender: "Male",
+    color: "Golden",
+    weight: "24 kg",
     image:
       "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1537151625747-768eb6cf92b6?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1568572933382-74d440642117?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Milo is friendly, social, and loves gentle walks and playing fetch. Great with kids and other pets.",
+    health:
+      "Vaccinated, dewormed, vet-checked. No known allergies. Feeding: 2 meals/day, fresh water always.",
+    shelter: {
+      name: "Coastal Shelter, CTG",
+      phone: "+880 18XX-XXXXXX",
+      email: "coastalshelter.ctg@gmail.com",
+      since: "2021",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Friendly with kids",
+      "Friendly with pets",
+      "Basic training done",
+      "Healthy routine guidance",
+      "Transparent adoption steps",
+    ],
+    rules: [
+      "Valid ID required",
+      "Family interview may be requested",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.8,
+      count: 83,
+      breakdown: { 5: 62, 4: 16, 3: 4, 2: 1, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Farhan Dewan",
+        role: "Adopter",
+        rating: 5,
+        text: "Smooth process, transparent updates, and Milo’s profile was accurate. The shelter team guided us throughout.",
+        avatar: "https://i.pravatar.cc/120?img=12",
+        date: "Dec 2025",
+      },
+      {
+        name: "Ethan",
+        role: "Adopter",
+        rating: 5,
+        text: "Very professional. Health notes and vaccination info were clear. Highly recommended!",
+        avatar: "https://i.pravatar.cc/120?img=25",
+        date: "Nov 2025",
+      },
+    ],
   },
+
   {
     id: "p3",
     name: "Simba",
@@ -35,11 +149,66 @@ export const PETS = [
     age: "Kitten",
     location: "Sylhet",
     vaccinated: false,
+    neutered: false,
     status: "Available",
     gender: "Male",
+    color: "Orange Tabby",
+    weight: "1.2 kg",
     image:
       "https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1516972810927-80185027ca84?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1511275539165-cc46b1ee89bf?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Simba is playful and curious—perfect for a loving indoor home. He enjoys toys and gentle attention.",
+    health:
+      "Not vaccinated yet due to age. Deworming done. Shelter will guide vaccination schedule.",
+    shelter: {
+      name: "Sylhet Pet Rescue",
+      phone: "+880 16XX-XXXXXX",
+      email: "sylhet.rescue@gmail.com",
+      since: "2020",
+    },
+    facilities: [
+      "Indoor friendly",
+      "Playful temperament",
+      "Feeding guidance",
+      "Health notes included",
+      "Adoption guidance",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.6,
+      count: 41,
+      breakdown: { 5: 28, 4: 10, 3: 2, 2: 1, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Ayesha Kabir",
+        role: "Adopter",
+        rating: 5,
+        text: "Cute and energetic kitten. The shelter team was very supportive.",
+        avatar: "https://i.pravatar.cc/120?img=45",
+        date: "Oct 2025",
+      },
+      {
+        name: "Tanvir Hossain",
+        role: "Adopter",
+        rating: 4,
+        text: "Clear instructions and smooth communication. Loved the transparency.",
+        avatar: "https://i.pravatar.cc/120?img=7",
+        date: "Sep 2025",
+      },
+    ],
   },
+
   {
     id: "p4",
     name: "Bella",
@@ -48,11 +217,67 @@ export const PETS = [
     age: "Young",
     location: "Dhaka",
     vaccinated: true,
+    neutered: false,
     status: "Pending",
     gender: "Female",
+    color: "Chocolate Brown",
+    weight: "19 kg",
     image:
       "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Bella is energetic and affectionate. She’s learning basic commands and loves structured routines and playtime.",
+    health:
+      "Vaccinated and vet-checked. Pending adoption review. Feeding: 2 meals/day. Regular exercise recommended.",
+    shelter: {
+      name: "Dhaka Animal Care",
+      phone: "+880 19XX-XXXXXX",
+      email: "dhaka.animalcare@gmail.com",
+      since: "2019",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Training started",
+      "Energetic temperament",
+      "Family friendly",
+      "Health notes included",
+    ],
+    rules: [
+      "Valid ID required",
+      "Home visit may be requested",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.5,
+      count: 38,
+      breakdown: { 5: 22, 4: 12, 3: 3, 2: 1, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Raihan Islam",
+        role: "Adopter",
+        rating: 5,
+        text: "Very helpful team and detailed profile information.",
+        avatar: "https://i.pravatar.cc/120?img=13",
+        date: "Aug 2025",
+      },
+      {
+        name: "Mitu Saha",
+        role: "Adopter",
+        rating: 4,
+        text: "The process is well-organized. Waiting for approval updates.",
+        avatar: "https://i.pravatar.cc/120?img=41",
+        date: "Jul 2025",
+      },
+    ],
   },
+
   {
     id: "p5",
     name: "Oreo",
@@ -61,11 +286,66 @@ export const PETS = [
     age: "Adult",
     location: "Rajshahi",
     vaccinated: true,
+    neutered: true,
     status: "Available",
     gender: "Male",
+    color: "Black & White",
+    weight: "4.6 kg",
     image:
       "https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1511275539165-cc46b1ee89bf?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1516972810927-80185027ca84?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Oreo is calm, fluffy, and loves quiet corners. Ideal for an indoor home and gentle companionship.",
+    health:
+      "Vaccinated, dewormed, groomed regularly. Requires occasional brushing. No known medical issues.",
+    shelter: {
+      name: "Rajshahi Safe Paws",
+      phone: "+880 15XX-XXXXXX",
+      email: "rajshahi.safepaws@gmail.com",
+      since: "2020",
+    },
+    facilities: [
+      "Vaccinated & Groomed",
+      "Indoor friendly",
+      "Calm temperament",
+      "Litter trained",
+      "Health notes included",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.7,
+      count: 44,
+      breakdown: { 5: 30, 4: 11, 3: 3, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Sadia Ahmed",
+        role: "Adopter",
+        rating: 5,
+        text: "Very premium experience. Everything was clear and professional.",
+        avatar: "https://i.pravatar.cc/120?img=6",
+        date: "Oct 2025",
+      },
+      {
+        name: "Irfan Naim",
+        role: "Adopter",
+        rating: 4,
+        text: "Good profile info and smooth communication.",
+        avatar: "https://i.pravatar.cc/120?img=29",
+        date: "Sep 2025",
+      },
+    ],
   },
+
   {
     id: "p6",
     name: "Rocky",
@@ -74,10 +354,65 @@ export const PETS = [
     age: "Adult",
     location: "Khulna",
     vaccinated: false,
+    neutered: true,
     status: "Available",
     gender: "Male",
+    color: "Black & Tan",
+    weight: "28 kg",
     image:
       "https://images.unsplash.com/photo-1525253086316-d0c936c814f8?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1525253086316-d0c936c814f8?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1568572933382-74d440642117?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Rocky is loyal and alert. Great for someone experienced with large dogs. Enjoys long walks and training sessions.",
+    health:
+      "Not fully vaccinated. Dewormed and vet-checked. Shelter will assist with vaccination plan after adoption.",
+    shelter: {
+      name: "Khulna Rescue Circle",
+      phone: "+880 14XX-XXXXXX",
+      email: "khulna.rescuecircle@gmail.com",
+      since: "2018",
+    },
+    facilities: [
+      "Vet checked",
+      "Training friendly",
+      "Active temperament",
+      "Routine guidance",
+      "Transparent request updates",
+    ],
+    rules: [
+      "Valid ID required",
+      "Experience preferred for large dogs",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.6,
+      count: 35,
+      breakdown: { 5: 22, 4: 10, 3: 2, 2: 1, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Shawon Karim",
+        role: "Adopter",
+        rating: 5,
+        text: "Very disciplined process and clear guidelines.",
+        avatar: "https://i.pravatar.cc/120?img=21",
+        date: "Aug 2025",
+      },
+      {
+        name: "Nusrat Jahan",
+        role: "Adopter",
+        rating: 4,
+        text: "Good support and transparency on health status.",
+        avatar: "https://i.pravatar.cc/120?img=39",
+        date: "Jul 2025",
+      },
+    ],
   },
 
   // ✅ Rabbit
@@ -89,10 +424,64 @@ export const PETS = [
     age: "Young",
     location: "Barishal",
     vaccinated: true,
+    neutered: false,
     status: "Available",
     gender: "Female",
+    color: "White",
+    weight: "1.8 kg",
     image:
       "https://images.unsplash.com/photo-1584553421349-3557474bed79?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1584553421349-3557474bed79?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1599447101229-014f3a7395a0?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Snowy is gentle and quiet. Perfect for a calm home. She likes fresh veggies and a clean, cozy enclosure.",
+    health:
+      "Vaccinated and vet-checked. Feeding guidance provided. Regular nail trimming recommended.",
+    shelter: {
+      name: "Barishal Bunny Care",
+      phone: "+880 13XX-XXXXXX",
+      email: "barishal.bunnycare@gmail.com",
+      since: "2021",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Calm temperament",
+      "Feeding guidance",
+      "Care sheet included",
+      "Beginner friendly",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.8,
+      count: 22,
+      breakdown: { 5: 18, 4: 3, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Mehjabin",
+        role: "Adopter",
+        rating: 5,
+        text: "Super cute rabbit and very clear care guidance.",
+        avatar: "https://i.pravatar.cc/120?img=15",
+        date: "Nov 2025",
+      },
+      {
+        name: "Rafi",
+        role: "Adopter",
+        rating: 4,
+        text: "Everything was organized and the shelter team was kind.",
+        avatar: "https://i.pravatar.cc/120?img=10",
+        date: "Oct 2025",
+      },
+    ],
   },
 
   // ✅ Parrot
@@ -104,10 +493,65 @@ export const PETS = [
     age: "Adult",
     location: "Dhaka",
     vaccinated: false,
+    neutered: false,
     status: "Available",
     gender: "Male",
+    color: "Blue & Yellow",
+    weight: "1.1 kg",
     image:
       "https://images.unsplash.com/photo-1544923408-75c5cef46f14?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1544923408-75c5cef46f14?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1501706362039-c6e80949f5c6?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1456926631375-92c8ce872def?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Kiwi is intelligent and social. He loves attention, toys, and gentle training. Best for owners with bird care knowledge.",
+    health:
+      "Vet-checked. Not vaccinated. Care instructions provided including diet and cage enrichment.",
+    shelter: {
+      name: "Dhaka Bird Rescue",
+      phone: "+880 12XX-XXXXXX",
+      email: "dhaka.birdrescue@gmail.com",
+      since: "2017",
+    },
+    facilities: [
+      "Vet checked",
+      "Care sheet included",
+      "Diet guidance",
+      "Enrichment tips",
+      "Owner training support",
+    ],
+    rules: [
+      "Valid ID required",
+      "Bird care experience preferred",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.6,
+      count: 19,
+      breakdown: { 5: 13, 4: 5, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Sabbir",
+        role: "Adopter",
+        rating: 5,
+        text: "Very authentic profile, and guidance was detailed.",
+        avatar: "https://i.pravatar.cc/120?img=27",
+        date: "Sep 2025",
+      },
+      {
+        name: "Raisa",
+        role: "Adopter",
+        rating: 4,
+        text: "Nice experience, just wish vaccination info was available earlier.",
+        avatar: "https://i.pravatar.cc/120?img=48",
+        date: "Aug 2025",
+      },
+    ],
   },
 
   // ✅ Hamster
@@ -119,10 +563,63 @@ export const PETS = [
     age: "Young",
     location: "Mymensingh",
     vaccinated: false,
+    neutered: false,
     status: "Available",
     gender: "Male",
+    color: "Golden Brown",
+    weight: "120 g",
     image:
       "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1543946603-0f2a3fdfaf7a?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1599447101229-014f3a7395a0?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Peanut is small, curious, and active at night. Needs a proper wheel, bedding, and gentle handling.",
+    health:
+      "Vet-checked. No vaccination required for hamster. Feeding routine and habitat setup guide included.",
+    shelter: {
+      name: "Mymensingh Small Pet Care",
+      phone: "+880 11XX-XXXXXX",
+      email: "mymensingh.smallpet@gmail.com",
+      since: "2021",
+    },
+    facilities: [
+      "Vet checked",
+      "Habitat setup guide",
+      "Diet guidance",
+      "Beginner friendly",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.7,
+      count: 17,
+      breakdown: { 5: 12, 4: 4, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Samiul",
+        role: "Adopter",
+        rating: 5,
+        text: "Very detailed care instructions. Premium experience.",
+        avatar: "https://i.pravatar.cc/120?img=3",
+        date: "Oct 2025",
+      },
+      {
+        name: "Nisa",
+        role: "Adopter",
+        rating: 4,
+        text: "Nice and simple process. Clear guidelines.",
+        avatar: "https://i.pravatar.cc/120?img=33",
+        date: "Sep 2025",
+      },
+    ],
   },
 
   // ✅ Turtle
@@ -134,10 +631,63 @@ export const PETS = [
     age: "Adult",
     location: "Khulna",
     vaccinated: false,
+    neutered: false,
     status: "Available",
     gender: "Female",
+    color: "Green",
+    weight: "1.4 kg",
     image:
       "https://images.unsplash.com/photo-1617191518109-b6cb7d429f4d?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1617191518109-b6cb7d429f4d?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1603026932853-9a4f96a1b9b0?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Shelly is calm and low-maintenance. Needs a clean tank, UVB light, and proper diet.",
+    health:
+      "Vet-checked. No vaccination. Care guide includes tank setup, UVB, and feeding routine.",
+    shelter: {
+      name: "Khulna Aqua & Reptile Care",
+      phone: "+880 10XX-XXXXXX",
+      email: "khulna.reptilecare@gmail.com",
+      since: "2019",
+    },
+    facilities: [
+      "Vet checked",
+      "Tank setup guide",
+      "Diet guidance",
+      "Beginner friendly",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.6,
+      count: 14,
+      breakdown: { 5: 9, 4: 4, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Rahat",
+        role: "Adopter",
+        rating: 5,
+        text: "Very clear instructions, loved the transparency.",
+        avatar: "https://i.pravatar.cc/120?img=18",
+        date: "Aug 2025",
+      },
+      {
+        name: "Nadia",
+        role: "Adopter",
+        rating: 4,
+        text: "Good guidance and premium feel overall.",
+        avatar: "https://i.pravatar.cc/120?img=52",
+        date: "Jul 2025",
+      },
+    ],
   },
 
   // ✅ Fish
@@ -149,13 +699,65 @@ export const PETS = [
     age: "Young",
     location: "Sylhet",
     vaccinated: false,
+    neutered: false,
     status: "Available",
     gender: "Male",
+    color: "Blue",
+    weight: "—",
     image:
       "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Neon is vibrant and active. Needs clean water and a proper small aquarium setup.",
+    health:
+      "No vaccination required. Water quality checklist provided. Feeding guidance included.",
+    shelter: {
+      name: "Sylhet Aquarium Care",
+      phone: "+880 09XX-XXXXXX",
+      email: "sylhet.aquacare@gmail.com",
+      since: "2020",
+    },
+    facilities: [
+      "Water setup guide",
+      "Feeding guide",
+      "Beginner friendly",
+      "Care checklist",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.5,
+      count: 12,
+      breakdown: { 5: 7, 4: 4, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Imran",
+        role: "Adopter",
+        rating: 5,
+        text: "Loved the care checklist and premium documentation.",
+        avatar: "https://i.pravatar.cc/120?img=23",
+        date: "Sep 2025",
+      },
+      {
+        name: "Rupa",
+        role: "Adopter",
+        rating: 4,
+        text: "Great guidance, easy process.",
+        avatar: "https://i.pravatar.cc/120?img=43",
+        date: "Aug 2025",
+      },
+    ],
   },
 
-  // More Dogs/Cats + Others
   {
     id: "p12",
     name: "Nala",
@@ -164,11 +766,65 @@ export const PETS = [
     age: "Young",
     location: "Barishal",
     vaccinated: true,
+    neutered: true,
     status: "Available",
     gender: "Female",
+    color: "Brown Spotted",
+    weight: "3.1 kg",
     image:
       "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1516972810927-80185027ca84?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Nala is confident, playful, and loves interactive toys. Best for a home that can give daily playtime.",
+    health:
+      "Vaccinated and vet-checked. Indoor preferred. Feeding: 2 meals/day. Litter trained.",
+    shelter: {
+      name: "Barishal Safe Paws",
+      phone: "+880 20XX-XXXXXX",
+      email: "barishal.safepaws@gmail.com",
+      since: "2019",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Litter trained",
+      "Active temperament",
+      "Health notes included",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.7,
+      count: 29,
+      breakdown: { 5: 20, 4: 7, 3: 2, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Zara",
+        role: "Adopter",
+        rating: 5,
+        text: "Very clean and professional experience.",
+        avatar: "https://i.pravatar.cc/120?img=54",
+        date: "Nov 2025",
+      },
+      {
+        name: "Shihab",
+        role: "Adopter",
+        rating: 4,
+        text: "Good profile info and quick shelter response.",
+        avatar: "https://i.pravatar.cc/120?img=9",
+        date: "Oct 2025",
+      },
+    ],
   },
+
   {
     id: "p13",
     name: "Charlie",
@@ -177,11 +833,65 @@ export const PETS = [
     age: "Puppy",
     location: "Mymensingh",
     vaccinated: true,
+    neutered: false,
     status: "Available",
     gender: "Male",
+    color: "Cream",
+    weight: "6.5 kg",
     image:
       "https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1568572933382-74d440642117?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Charlie is cheerful and curious. Great for families who can provide training and playtime.",
+    health:
+      "Vaccinated and vet-checked. Puppy routine guidance included. Deworming done.",
+    shelter: {
+      name: "Mymensingh Dog Rescue",
+      phone: "+880 21XX-XXXXXX",
+      email: "mymensingh.dogrescue@gmail.com",
+      since: "2020",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Training guidance",
+      "Family friendly",
+      "Health notes included",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.6,
+      count: 26,
+      breakdown: { 5: 17, 4: 7, 3: 2, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Arafat",
+        role: "Adopter",
+        rating: 5,
+        text: "Very smooth process and the puppy is adorable!",
+        avatar: "https://i.pravatar.cc/120?img=24",
+        date: "Dec 2025",
+      },
+      {
+        name: "Maliha",
+        role: "Adopter",
+        rating: 4,
+        text: "Good communication and clear instructions.",
+        avatar: "https://i.pravatar.cc/120?img=50",
+        date: "Nov 2025",
+      },
+    ],
   },
+
   {
     id: "p14",
     name: "Coco",
@@ -190,11 +900,65 @@ export const PETS = [
     age: "Young",
     location: "Rajshahi",
     vaccinated: false,
+    neutered: false,
     status: "Available",
     gender: "Female",
+    color: "Gray & Yellow",
+    weight: "90 g",
     image:
       "https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1456926631375-92c8ce872def?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1501706362039-c6e80949f5c6?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1544923408-75c5cef46f14?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Coco is sweet and responsive. Loves whistling and gentle interaction. Great for indoor bird lovers.",
+    health:
+      "Vet-checked. Diet guidance included. Cage enrichment tips provided.",
+    shelter: {
+      name: "Rajshahi Bird Care",
+      phone: "+880 22XX-XXXXXX",
+      email: "rajshahi.birdcare@gmail.com",
+      since: "2022",
+    },
+    facilities: [
+      "Vet checked",
+      "Diet guidance",
+      "Enrichment tips",
+      "Beginner friendly",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.6,
+      count: 15,
+      breakdown: { 5: 10, 4: 4, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Mahir",
+        role: "Adopter",
+        rating: 5,
+        text: "Nice premium flow and clear bird-care guide.",
+        avatar: "https://i.pravatar.cc/120?img=28",
+        date: "Oct 2025",
+      },
+      {
+        name: "Rima",
+        role: "Adopter",
+        rating: 4,
+        text: "Loved the tips for cage setup and diet.",
+        avatar: "https://i.pravatar.cc/120?img=44",
+        date: "Sep 2025",
+      },
+    ],
   },
+
   {
     id: "p15",
     name: "Max",
@@ -203,11 +967,66 @@ export const PETS = [
     age: "Young",
     location: "Dhaka",
     vaccinated: true,
+    neutered: false,
     status: "Available",
     gender: "Male",
+    color: "White & Gray",
+    weight: "22 kg",
     image:
       "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1568572933382-74d440642117?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Max is energetic and playful. Best for active owners. Loves running and outdoor walks.",
+    health:
+      "Vaccinated and vet-checked. High-energy routine guidance included.",
+    shelter: {
+      name: "Dhaka Northern Paws",
+      phone: "+880 23XX-XXXXXX",
+      email: "dhaka.northernpaws@gmail.com",
+      since: "2018",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Active temperament",
+      "Training friendly",
+      "Routine guidance",
+    ],
+    rules: [
+      "Valid ID required",
+      "Active home preferred",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.7,
+      count: 31,
+      breakdown: { 5: 22, 4: 7, 3: 2, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Sakib",
+        role: "Adopter",
+        rating: 5,
+        text: "Max is amazing and the process felt very premium.",
+        avatar: "https://i.pravatar.cc/120?img=35",
+        date: "Dec 2025",
+      },
+      {
+        name: "Nishat",
+        role: "Adopter",
+        rating: 4,
+        text: "Clear guidelines and fast response.",
+        avatar: "https://i.pravatar.cc/120?img=58",
+        date: "Nov 2025",
+      },
+    ],
   },
+
   {
     id: "p16",
     name: "Misty",
@@ -216,11 +1035,64 @@ export const PETS = [
     age: "Adult",
     location: "Chattogram",
     vaccinated: true,
+    neutered: true,
     status: "Pending",
     gender: "Female",
+    color: "Cream & Brown",
+    weight: "3.8 kg",
     image:
       "https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1511275539165-cc46b1ee89bf?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1516972810927-80185027ca84?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Misty is affectionate and vocal in a cute way. Loves attention and warm corners.",
+    health: "Vaccinated, vet-checked. Pending adoption review. Litter trained.",
+    shelter: {
+      name: "Chattogram Cat Haven",
+      phone: "+880 24XX-XXXXXX",
+      email: "ctg.cathaven@gmail.com",
+      since: "2020",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Litter trained",
+      "Indoor friendly",
+      "Health notes included",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.6,
+      count: 23,
+      breakdown: { 5: 15, 4: 7, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Borna",
+        role: "Adopter",
+        rating: 5,
+        text: "The profile info was clear and the process was organized.",
+        avatar: "https://i.pravatar.cc/120?img=60",
+        date: "Oct 2025",
+      },
+      {
+        name: "Hridoy",
+        role: "Adopter",
+        rating: 4,
+        text: "Waiting on approval updates, but overall good experience.",
+        avatar: "https://i.pravatar.cc/120?img=5",
+        date: "Sep 2025",
+      },
+    ],
   },
+
   {
     id: "p17",
     name: "Bubbles",
@@ -229,11 +1101,65 @@ export const PETS = [
     age: "Young",
     location: "Dhaka",
     vaccinated: false,
+    neutered: false,
     status: "Available",
     gender: "Male",
+    color: "Orange",
+    weight: "—",
     image:
       "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Bubbles is bright and active. Great for beginners with a basic aquarium setup.",
+    health:
+      "No vaccination required. Water quality guide and feeding routine included.",
+    shelter: {
+      name: "Dhaka Aqua Care",
+      phone: "+880 25XX-XXXXXX",
+      email: "dhaka.aquacare@gmail.com",
+      since: "2019",
+    },
+    facilities: [
+      "Water setup guide",
+      "Care checklist",
+      "Beginner friendly",
+      "Feeding guide",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.5,
+      count: 11,
+      breakdown: { 5: 6, 4: 4, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Nayeem",
+        role: "Adopter",
+        rating: 5,
+        text: "Nice guide for water setup. Smooth process.",
+        avatar: "https://i.pravatar.cc/120?img=26",
+        date: "Aug 2025",
+      },
+      {
+        name: "Sumi",
+        role: "Adopter",
+        rating: 4,
+        text: "Premium feel and simple adoption steps.",
+        avatar: "https://i.pravatar.cc/120?img=49",
+        date: "Jul 2025",
+      },
+    ],
   },
+
   {
     id: "p18",
     name: "Thumper",
@@ -242,11 +1168,65 @@ export const PETS = [
     age: "Adult",
     location: "Sylhet",
     vaccinated: true,
+    neutered: true,
     status: "Available",
     gender: "Male",
+    color: "White",
+    weight: "2.6 kg",
     image:
       "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1548767797-d8c844163c4c?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1584553421349-3557474bed79?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1599447101229-014f3a7395a0?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Thumper is fluffy and calm. Needs regular grooming and a clean enclosure. Perfect for a peaceful home.",
+    health:
+      "Vaccinated and vet-checked. Grooming guidance included. No known health issues.",
+    shelter: {
+      name: "Sylhet Bunny Shelter",
+      phone: "+880 26XX-XXXXXX",
+      email: "sylhet.bunny@gmail.com",
+      since: "2020",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Grooming guide",
+      "Calm temperament",
+      "Care sheet included",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.8,
+      count: 20,
+      breakdown: { 5: 16, 4: 3, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Riya",
+        role: "Adopter",
+        rating: 5,
+        text: "Super clean process and grooming instructions were very helpful.",
+        avatar: "https://i.pravatar.cc/120?img=46",
+        date: "Nov 2025",
+      },
+      {
+        name: "Hossain",
+        role: "Adopter",
+        rating: 4,
+        text: "Great experience overall, professional shelter.",
+        avatar: "https://i.pravatar.cc/120?img=8",
+        date: "Oct 2025",
+      },
+    ],
   },
+
   {
     id: "p19",
     name: "Daisy",
@@ -255,11 +1235,65 @@ export const PETS = [
     age: "Adult",
     location: "Rajshahi",
     vaccinated: true,
+    neutered: true,
     status: "Available",
     gender: "Female",
+    color: "Tri-color",
+    weight: "12 kg",
     image:
       "https://images.unsplash.com/photo-1619983081563-430f63602796?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1619983081563-430f63602796?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1568572933382-74d440642117?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Daisy is curious and friendly. Loves sniff-walks and gentle playtime. Great family companion.",
+    health:
+      "Vaccinated, dewormed, and vet-checked. Diet plan and exercise routine included.",
+    shelter: {
+      name: "Rajshahi Dog Support",
+      phone: "+880 27XX-XXXXXX",
+      email: "rajshahi.dogs@gmail.com",
+      since: "2018",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Family friendly",
+      "Routine guidance",
+      "Health notes included",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.7,
+      count: 34,
+      breakdown: { 5: 24, 4: 8, 3: 2, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Tanim",
+        role: "Adopter",
+        rating: 5,
+        text: "Very premium experience and Daisy is adorable.",
+        avatar: "https://i.pravatar.cc/120?img=37",
+        date: "Dec 2025",
+      },
+      {
+        name: "Sohana",
+        role: "Adopter",
+        rating: 4,
+        text: "Clear communication and smooth adoption process.",
+        avatar: "https://i.pravatar.cc/120?img=56",
+        date: "Nov 2025",
+      },
+    ],
   },
+
   {
     id: "p20",
     name: "Shadow",
@@ -268,11 +1302,65 @@ export const PETS = [
     age: "Adult",
     location: "Khulna",
     vaccinated: true,
+    neutered: true,
     status: "Available",
     gender: "Male",
+    color: "Dark Gray",
+    weight: "5.8 kg",
     image:
       "https://images.unsplash.com/photo-1511044568932-338cba0ad803?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1511044568932-338cba0ad803?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1516972810927-80185027ca84?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1511275539165-cc46b1ee89bf?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Shadow is calm, majestic, and affectionate. Needs regular brushing and gentle attention.",
+    health:
+      "Vaccinated and vet-checked. Grooming guidance included. Indoor preferred.",
+    shelter: {
+      name: "Khulna Cat Guardians",
+      phone: "+880 28XX-XXXXXX",
+      email: "khulna.cats@gmail.com",
+      since: "2019",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Grooming guide",
+      "Indoor friendly",
+      "Health notes included",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.8,
+      count: 30,
+      breakdown: { 5: 23, 4: 6, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Anik",
+        role: "Adopter",
+        rating: 5,
+        text: "Very clean UI experience and Shadow’s info was very accurate.",
+        avatar: "https://i.pravatar.cc/120?img=14",
+        date: "Oct 2025",
+      },
+      {
+        name: "Moumita",
+        role: "Adopter",
+        rating: 4,
+        text: "Professional shelter, fast response.",
+        avatar: "https://i.pravatar.cc/120?img=42",
+        date: "Sep 2025",
+      },
+    ],
   },
+
   {
     id: "p21",
     name: "Nibbles",
@@ -281,11 +1369,65 @@ export const PETS = [
     age: "Young",
     location: "Chattogram",
     vaccinated: false,
+    neutered: false,
     status: "Available",
     gender: "Female",
+    color: "Gray",
+    weight: "80 g",
     image:
       "https://images.unsplash.com/photo-1543946603-0f2a3fdfaf7a?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1543946603-0f2a3fdfaf7a?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1599447101229-014f3a7395a0?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Nibbles is small and gentle. Needs a safe enclosure, wheel, bedding, and soft handling.",
+    health:
+      "Vet-checked. No vaccination required. Feeding and habitat setup guide provided.",
+    shelter: {
+      name: "CTG Small Pet Care",
+      phone: "+880 29XX-XXXXXX",
+      email: "ctg.smallpet@gmail.com",
+      since: "2021",
+    },
+    facilities: [
+      "Vet checked",
+      "Habitat setup guide",
+      "Diet guidance",
+      "Beginner friendly",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.6,
+      count: 13,
+      breakdown: { 5: 9, 4: 3, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Sajid",
+        role: "Adopter",
+        rating: 5,
+        text: "Nice documentation and premium feel overall.",
+        avatar: "https://i.pravatar.cc/120?img=19",
+        date: "Sep 2025",
+      },
+      {
+        name: "Elma",
+        role: "Adopter",
+        rating: 4,
+        text: "Good instructions, easy adoption steps.",
+        avatar: "https://i.pravatar.cc/120?img=40",
+        date: "Aug 2025",
+      },
+    ],
   },
+
   {
     id: "p22",
     name: "Rex",
@@ -294,11 +1436,66 @@ export const PETS = [
     age: "Adult",
     location: "Dhaka",
     vaccinated: true,
+    neutered: true,
     status: "Available",
     gender: "Male",
+    color: "Black",
+    weight: "30 kg",
     image:
       "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1568572933382-74d440642117?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1525253086316-d0c936c814f8?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Rex is confident and loyal. Best for experienced owners. Enjoys structured training and calm leadership.",
+    health:
+      "Vaccinated and vet-checked. Training routine and feeding plan included.",
+    shelter: {
+      name: "Dhaka Guard Dog Rescue",
+      phone: "+880 30XX-XXXXXX",
+      email: "dhaka.guardrescue@gmail.com",
+      since: "2017",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Training friendly",
+      "Routine guidance",
+      "Transparent adoption steps",
+    ],
+    rules: [
+      "Valid ID required",
+      "Experienced owner preferred",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.7,
+      count: 28,
+      breakdown: { 5: 20, 4: 6, 3: 2, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Arman",
+        role: "Adopter",
+        rating: 5,
+        text: "Very professional shelter and accurate health notes.",
+        avatar: "https://i.pravatar.cc/120?img=11",
+        date: "Nov 2025",
+      },
+      {
+        name: "Jannat",
+        role: "Adopter",
+        rating: 4,
+        text: "Great experience. Clear rules and fast response.",
+        avatar: "https://i.pravatar.cc/120?img=57",
+        date: "Oct 2025",
+      },
+    ],
   },
+
   {
     id: "p23",
     name: "Lily",
@@ -307,11 +1504,65 @@ export const PETS = [
     age: "Young",
     location: "Sylhet",
     vaccinated: true,
+    neutered: true,
     status: "Available",
     gender: "Female",
+    color: "White & Gray",
+    weight: "3.6 kg",
     image:
       "https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1529778873920-4da4926a72c2?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1511275539165-cc46b1ee89bf?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1516972810927-80185027ca84?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Lily is affectionate and gentle. Loves calm cuddles and soft spaces. Great for indoor homes.",
+    health:
+      "Vaccinated, vet-checked, litter trained. Feeding and grooming guidance included.",
+    shelter: {
+      name: "Sylhet Cat Circle",
+      phone: "+880 31XX-XXXXXX",
+      email: "sylhet.catcircle@gmail.com",
+      since: "2021",
+    },
+    facilities: [
+      "Vaccinated & Vet checked",
+      "Litter trained",
+      "Indoor friendly",
+      "Grooming guidance",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.8,
+      count: 27,
+      breakdown: { 5: 21, 4: 5, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Nafisa",
+        role: "Adopter",
+        rating: 5,
+        text: "Premium UI experience and everything was clear.",
+        avatar: "https://i.pravatar.cc/120?img=36",
+        date: "Dec 2025",
+      },
+      {
+        name: "Rony",
+        role: "Adopter",
+        rating: 4,
+        text: "Great communication and accurate details.",
+        avatar: "https://i.pravatar.cc/120?img=4",
+        date: "Nov 2025",
+      },
+    ],
   },
+
   {
     id: "p24",
     name: "Spike",
@@ -320,9 +1571,61 @@ export const PETS = [
     age: "Adult",
     location: "Barishal",
     vaccinated: false,
+    neutered: false,
     status: "Available",
     gender: "Male",
+    color: "Brown",
+    weight: "1.7 kg",
     image:
       "https://images.unsplash.com/photo-1603026932853-9a4f96a1b9b0?auto=format&fit=crop&w=1400&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1603026932853-9a4f96a1b9b0?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1617191518109-b6cb7d429f4d?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=1400&q=80",
+      "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=1400&q=80",
+    ],
+    about:
+      "Spike is calm and steady. Needs a proper habitat, clean water area, and a balanced diet.",
+    health: "Vet-checked. Habitat setup and feeding guidance included.",
+    shelter: {
+      name: "Barishal Reptile Care",
+      phone: "+880 32XX-XXXXXX",
+      email: "barishal.reptilecare@gmail.com",
+      since: "2020",
+    },
+    facilities: [
+      "Vet checked",
+      "Habitat setup guide",
+      "Diet guidance",
+      "Care checklist",
+    ],
+    rules: [
+      "Valid ID required",
+      "No resale policy",
+      "Follow-up check after adoption",
+    ],
+    ratings: {
+      average: 4.6,
+      count: 13,
+      breakdown: { 5: 9, 4: 3, 3: 1, 2: 0, 1: 0 },
+    },
+    reviews: [
+      {
+        name: "Tuhin",
+        role: "Adopter",
+        rating: 5,
+        text: "Loved the care checklist and simple adoption steps.",
+        avatar: "https://i.pravatar.cc/120?img=17",
+        date: "Oct 2025",
+      },
+      {
+        name: "Maya",
+        role: "Adopter",
+        rating: 4,
+        text: "Professional and clear guidance for beginners.",
+        avatar: "https://i.pravatar.cc/120?img=59",
+        date: "Sep 2025",
+      },
+    ],
   },
 ];

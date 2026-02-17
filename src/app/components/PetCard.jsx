@@ -74,10 +74,11 @@ const PetCard = ({ pet }) => {
 
         {/* CTA */}
         <div className="mt-5">
-          <Link href={`/pets/${pet.id}`} className="block">
-            <button className="w-full rounded-xl bg-accent px-4 py-2.5 text-background font-semibold hover:bg-accent-2 transition">
-              View Details
-            </button>
+          <Link
+            href={`/pets/${pet.id}`}
+            className="block w-full rounded-xl bg-accent px-4 py-2.5 text-center text-background font-semibold hover:bg-accent-2 transition"
+          >
+            View Details
           </Link>
 
           <p className="mt-2 text-[11px] text-muted text-center">
