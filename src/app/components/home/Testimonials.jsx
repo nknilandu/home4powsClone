@@ -175,7 +175,7 @@ const Testimonials = () => {
   return (
     <section className="relative overflow-hidden">
 
-      <div className="py-10 sm:py-12">
+      <div className="py-5">
         <div className="rounded-3xl border border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
           {/* header */}
           <div className="border-b border-border px-4 sm:px-6 py-5">

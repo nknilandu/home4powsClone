@@ -5,6 +5,8 @@ import Newsletter from "../components/home/Newsletter";
 import Testimonials from "../components/home/Testimonials";
 import Banner from "../components/home/Banner";
 import FeaturedPets from "../components/home/FeaturedPets";
+import JoinCommunity from "../components/home/JoinCommunity";
+import UpcomingEvent from "../components/home/UpcomingEvent";
 
 const HomePage = () => {
   return (
@@ -14,6 +16,8 @@ const HomePage = () => {
       <FeaturedPets></FeaturedPets>
       <Newsletter></Newsletter>
       <Testimonials></Testimonials>
+      <UpcomingEvent></UpcomingEvent>
+      <JoinCommunity></JoinCommunity>
     </div>
   );
 };

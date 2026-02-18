@@ -19,7 +19,7 @@ const Newsletter = () => {
     <section className="relative overflow-hidden">
       {/* Background accents */}
 
-      <div className="py-8 sm:py-12 lg:py-14">
+      <div className="py-5">
         <div className="relative rounded-3xl border border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
           {/* Top strip */}
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-border px-4 sm:px-6 py-4">
