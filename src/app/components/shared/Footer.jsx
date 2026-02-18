@@ -15,7 +15,7 @@ const Footer = () => {
 
       <div className="relative ">
         {/* glass wrapper */}
-        <div className=" border-t border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
+        <div className=" border-t border-border bg-background/50 backdrop-blur-lg shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
           {/* top strip */}
           {/* <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-border px-4 sm:px-6 py-5">
             <div className="flex items-center gap-3">

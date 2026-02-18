@@ -62,7 +62,7 @@ const Banner = () => {
   return (
     <section className="relative overflow-hidden">
 
-      <div className="relative mx-auto px-3 pt-6">
+      <div className="relative mx-auto pt-6">
         <div className="rounded-3xl border border-border bg-background/40 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
           <Swiper
             className="mySwiper"
