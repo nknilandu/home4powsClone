@@ -19,10 +19,11 @@ const HomePage = () => {
       <Banner></Banner>
       <FeaturedPets></FeaturedPets>
       <WhyAdopPets></WhyAdopPets>
+      <CarePets></CarePets>
       <Category></Category>
       <Testimonials></Testimonials>
       <Vaccination></Vaccination>
-      <CarePets></CarePets>
+
       <PetsImpact></PetsImpact>
       <PetsFood></PetsFood>
 

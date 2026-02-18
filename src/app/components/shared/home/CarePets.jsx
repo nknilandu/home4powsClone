@@ -26,7 +26,7 @@ const CarePets = () => {
       desc: "Maintain hygiene in living spaces, cages, and aquariums to prevent infections. Use pet-safe cleaning products and keep bedding fresh.",
       icon: <Sparkles className="h-5 w-5" />,
       image:
-        "https://images.unsplash.com/photo-1546447147-5a5b0cc1f8e0?auto=format&fit=crop&w=1400&q=80",
+        "https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&w=1400&q=80",
       tags: ["Daily cleaning", "Pet-safe products", "Odor control"],
     },
     {
@@ -34,7 +34,7 @@ const CarePets = () => {
       desc: "Physical activity improves mental and physical health. Add walks, toys, and short training games to reduce stress and boredom.",
       icon: <Dumbbell className="h-5 w-5" />,
       image:
-        "https://images.unsplash.com/photo-1537151625747-768eb6cf92b6?auto=format&fit=crop&w=1400&q=80",
+        "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1400&q=80",
       tags: ["Walk routine", "Interactive toys", "Mental health"],
     },
     {
@@ -42,7 +42,7 @@ const CarePets = () => {
       desc: "Schedule regular vet visits, vaccinations, and monitor behavior. Early checkups prevent future complications and lower treatment costs.",
       icon: <Stethoscope className="h-5 w-5" />,
       image:
-        "https://images.unsplash.com/photo-1601758177250-8b3ed8d3b78f?auto=format&fit=crop&w=1400&q=80",
+        "https://images.unsplash.com/photo-1511044568932-338cba0ad803?auto=format&fit=crop&w=1400&q=80",
       tags: ["Vaccination", "Deworming", "Early detection"],
     },
   ];
