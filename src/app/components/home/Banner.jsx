@@ -61,12 +61,8 @@ const Banner = () => {
 
   return (
     <section className="relative overflow-hidden">
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-24 -right-24 h-64 w-64 rounded-full bg-accent/10 blur-3xl" />
-        <div className="absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-primary/10 blur-3xl" />
-      </div>
 
-      <div className="relative max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-6">
+      <div className="relative mx-auto px-3 pt-6">
         <div className="rounded-3xl border border-border bg-background/40 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
           <Swiper
             className="mySwiper"
@@ -76,14 +72,14 @@ const Banner = () => {
           >
             {banner.map((item, index) => (
               <SwiperSlide key={index}>
-                <div className="relative overflow-hidden min-h-[300px] sm:min-h-[380px] lg:min-h-[460px]">
+                <div className="relative overflow-hidden h-[300px] sm:h-[400px] md:h-[520px]">
                   <Image
                     src={item.imgLocation}
                     alt={item.title}
                     fill
                     priority={index === 0}
-                    className="object-cover"
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 1200px"
+                    className="absolute inset-0 w-full h-full object-cover"
+                    // sizes="(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 1200px"
                   />
 
                   <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/70 to-transparent" />
