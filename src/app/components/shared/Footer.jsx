@@ -2,8 +2,10 @@ import Link from "next/link";
 import React from "react";
 import { IoMdCall } from "react-icons/io";
 import { SiGmail } from "react-icons/si";
-import { IoLocationSharp } from "react-icons/io5";
+import { IoLocationSharp, IoShieldHalfSharp } from "react-icons/io5";
 import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa6";
+import { BsInfoCircleFill } from "react-icons/bs";
+import { FaThList } from "react-icons/fa";
 import Logo from "./Logo";
 
 const Footer = () => {
@@ -38,7 +40,7 @@ const Footer = () => {
             </div>
 
             {/* Contact */}
-            <div className="min-w-0">
+            <div className="min-w-0 flex flex-col justify-center">
               <h3 className="text-foreground font-semibold text-lg">
                 Contact Us
               </h3>
@@ -67,43 +69,36 @@ const Footer = () => {
             </div>
 
             {/* Useful links */}
-            <div className="min-w-0">
+            <div className="min-w-0 flex flex-col justify-center">
               <h3 className="text-foreground font-semibold text-lg">
                 Useful Links
               </h3>
-
               <ul className="mt-4 space-y-3 text-sm">
-                <li>
-                  <Link
-                    href="/about"
-                    className="text-muted hover:text-primary transition"
-                  >
-                    About Us
-                  </Link>
+                <li className="flex items-center gap-3 text-muted hover:text-primary transition">
+                  <span className="rounded-xl border border-border bg-surface p-2 text-primary">
+                    <BsInfoCircleFill />
+                  </span>
+                  <span className="break-words">About Us</span>
                 </li>
 
-                <li>
-                  <Link
-                    href="/list"
-                    className="text-muted hover:text-primary transition"
-                  >
-                    Explore List
-                  </Link>
+                <li className="flex items-center gap-3 text-muted hover:text-primary transition">
+                  <span className="rounded-xl border border-border bg-surface p-2 text-primary">
+                    <FaThList />
+                  </span>
+                  <span className="break-words">Explore List</span>
                 </li>
 
-                <li>
-                  <Link
-                    href="/policy"
-                    className="text-muted hover:text-primary transition"
-                  >
-                    Privacy Policy
-                  </Link>
+                <li className="flex items-center gap-3 text-muted hover:text-primary transition">
+                  <span className="rounded-xl border border-border bg-surface p-2 text-primary">
+                    <IoShieldHalfSharp />
+                  </span>
+                  <span className="break-words">Privacy Policy</span>
                 </li>
               </ul>
             </div>
 
             {/* Social */}
-            <div className="min-w-0">
+            <div className="min-w-0 flex flex-col justify-center">
               <h3 className="text-foreground font-semibold text-lg">
                 Social Contact
               </h3>

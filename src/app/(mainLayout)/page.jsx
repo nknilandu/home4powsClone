@@ -11,6 +11,8 @@ import Vaccination from "../components/shared/home/Vaccination";
 import PetsFood from "../components/shared/home/PetsFood";
 import PetsImpact from "../components/shared/home/PetsImpact";
 import CarePets from "../components/shared/home/CarePets";
+import JoinCommunity from "../components/home/JoinCommunity";
+import UpcomingEvent from "../components/home/UpcomingEvent";
 
 const HomePage = () => {
   return (
@@ -27,7 +29,9 @@ const HomePage = () => {
       <PetsImpact></PetsImpact>
       <PetsFood></PetsFood>
 
-      <Newsletter></Newsletter>
+      {/* <Newsletter></Newsletter> */}
+      <UpcomingEvent></UpcomingEvent>
+      <JoinCommunity></JoinCommunity>
     </div>
   );
 };

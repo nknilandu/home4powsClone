@@ -3,22 +3,23 @@
 import Link from "next/link";
 import Image from "next/image";
 import { MapPin, ShieldCheck, PawPrint } from "lucide-react";
+import { FaRegStar, FaStar } from "react-icons/fa6";
 
 const PetCard = ({ pet }) => {
   const statusStyle =
     pet.status === "Available"
-      ? "bg-primary/10 text-white"
+      ? "text-foreground"
       : "bg-gold/15 text-foreground";
 
   return (
     <article className="group rounded-3xl border border-border bg-background/70 backdrop-blur-md shadow-[0_18px_55px_-35px_rgba(0,0,0,0.35)] overflow-hidden hover:shadow-[0_22px_70px_-40px_rgba(0,0,0,0.45)] transition">
       {/* Image */}
-      <div className="relative h-52 w-full">
+      <div className="relative h-52 w-full overflow-hidden">
         <Image
           src={pet.image}
           alt={`${pet.name} photo`}
           fill
-          className="object-cover group-hover:scale-[1.02] transition-transform duration-500"
+          className="object-cover group-hover:scale-110 transition-transform duration-500"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
 
@@ -27,16 +28,23 @@ const PetCard = ({ pet }) => {
         {/* Status pill */}
         <div className="absolute left-3 top-3">
           <span
-            className={`inline-flex items-center gap-2 rounded-full border border-border px-3 py-1 text-xs font-semibold ${statusStyle}`}
+            className={`inline-flex items-center bg-white/5 backdrop-blur-2xl gap-2 rounded-full border border-border px-3 py-1 text-xs font-semibold ${statusStyle}`}
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            <span
+              className={`relative inline-block h-3 w-3 rounded-full  ${pet.status === "Available" ? "bg-green-600/40" : "bg-accent/40"}`}
+            >
+              <span
+                className={`absolute left-1/2 top-1/2 h-1.5 w-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full ${pet.status === "Available" ? "bg-green-600" : "bg-accent"}`}
+              />
+            </span>
+
             {pet.status}
           </span>
         </div>
       </div>
 
       {/* Content */}
-      <div className="p-5">
+      <div className="p-4">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
             <h3 className="text-lg font-bold text-foreground truncate">
@@ -49,6 +57,14 @@ const PetCard = ({ pet }) => {
             <PawPrint className="h-4 w-4 text-primary" />
             {pet.type}
           </span>
+        </div>
+
+        <div className="flex items-center gap-1 mt-1">
+          <FaRegStar size={15} className="-mt-1 text-primary" />
+          <p className="font-bold">
+            Donor:{" "}
+            <span className="font-normal text-accent">Abc company ltd</span>
+          </p>
         </div>
 
         {/* meta */}
