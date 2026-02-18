@@ -2,22 +2,20 @@ import Link from "next/link";
 import React from "react";
 import { IoMdCall } from "react-icons/io";
 import { SiGmail } from "react-icons/si";
-import { IoLocationSharp } from "react-icons/io5";
+import { IoLocationSharp, IoShieldHalfSharp } from "react-icons/io5";
 import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa6";
+import { BsInfoCircleFill } from "react-icons/bs";
+import { FaThList } from "react-icons/fa";
 import Logo from "./Logo";
 
 const Footer = () => {
   return (
     <footer className="relative overflow-hidden">
-      {/* background accents (same vibe as Newsletter) */}
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-accent/15 blur-3xl" />
-        <div className="absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-primary/15 blur-3xl" />
-      </div>
+      
 
-      <div className="relative max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-10 sm:py-14">
+      <div className="relative ">
         {/* glass wrapper */}
-        <div className="rounded-3xl border border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
+        <div className=" border-t border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
           {/* top strip */}
           {/* <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-border px-4 sm:px-6 py-5">
             <div className="flex items-center gap-3">
@@ -35,7 +33,8 @@ const Footer = () => {
             </span>
           </div> */}
 
-          {/* main content */}
+          <div className="max-w-7xl mx-auto ">
+                      {/* main content */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 p-4 sm:p-8 lg:p-10">
             {/* Logo / about */}
             <div className="min-w-0">
@@ -59,7 +58,7 @@ const Footer = () => {
             </div>
 
             {/* Contact */}
-            <div className="min-w-0">
+            <div className="min-w-0 flex flex-col justify-center">
               <h3 className="text-foreground font-semibold text-lg">
                 Contact Us
               </h3>
@@ -88,43 +87,38 @@ const Footer = () => {
             </div>
 
             {/* Useful links */}
-            <div className="min-w-0">
+            <div className="min-w-0 flex flex-col justify-center">
               <h3 className="text-foreground font-semibold text-lg">
                 Useful Links
               </h3>
-
               <ul className="mt-4 space-y-3 text-sm">
-                <li>
-                  <Link
-                    href="/about"
-                    className="text-muted hover:text-primary transition"
-                  >
-                    About Us
-                  </Link>
+                <li className="flex items-center gap-3 text-muted hover:text-primary transition">
+                  <span className="rounded-xl border border-border bg-surface p-2 text-primary">
+                    <BsInfoCircleFill />
+                  </span>
+                  <span className="break-words">About Us</span>
                 </li>
 
-                <li>
-                  <Link
-                    href="/list"
-                    className="text-muted hover:text-primary transition"
-                  >
-                    Explore List
-                  </Link>
+                <li className="flex items-center gap-3 text-muted hover:text-primary transition">
+                  <span className="rounded-xl border border-border bg-surface p-2 text-primary">
+                    <FaThList />
+                  </span>
+                  <span className="break-words">Explore List</span>
                 </li>
 
-                <li>
-                  <Link
-                    href="/policy"
-                    className="text-muted hover:text-primary transition"
-                  >
-                    Privacy Policy
-                  </Link>
+                <li className="flex items-center gap-3 text-muted hover:text-primary transition">
+                  <span className="rounded-xl border border-border bg-surface p-2 text-primary">
+                    <IoShieldHalfSharp />
+                  </span>
+                  <span className="break-words">Privacy Policy</span>
                 </li>
               </ul>
             </div>
 
+
+
             {/* Social */}
-            <div className="min-w-0">
+            <div className="min-w-0 flex flex-col justify-center">
               <h3 className="text-foreground font-semibold text-lg">
                 Social Contact
               </h3>
@@ -160,7 +154,7 @@ const Footer = () => {
           </div>
 
           {/* bottom bar */}
-          <div className="border-t border-border px-4 sm:px-6 py-4">
+          <div className="border-t  border-border px-10 sm:px-6 py-4">
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
               <p className="text-xs text-muted">
                 © 2026 Home4Paws. All rights reserved.
@@ -175,7 +169,10 @@ const Footer = () => {
 
           {/* bottom soft highlight */}
           <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 sm:h-20 bg-gradient-to-t from-accent/10 to-transparent" />
-        </div>
+       
+          </div>
+
+ </div>
       </div>
     </footer>
   );
