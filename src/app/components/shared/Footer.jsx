@@ -7,138 +7,196 @@ import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa6";
 import Logo from "./Logo";
 
 const Footer = () => {
-  return <footer className="relative overflow-hidden">
-      {/* Subtle background overlay for depth */}
-      <div className="absolute inset-0 bg-[#07121a] backdrop-blur-sm"></div>
+  return (
+    <footer className="relative  overflow-hidden">
+      <div className="pointer-events-none absolute w-full inset-0">
+        <div className="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-accent/15 blur-3xl" />
+        <div className="absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-primary/15 blur-3xl" />
+      </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-8 py-16">
-        {/* Main Footer Content - Glass Card Style */}
-
-        <div className="bg-black/40 backdrop-blur-xl border border-white/10 rounded-3xl shadow-2xl p-10 md:p-12">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
-            {/* Logo & Title */}
-            <div className="flex flex-col items-center md:items-start">
-                  {/* logo */}
-                  
-                  <Logo height={120} width={120} size='xl'></Logo>
+      <div className="relative w-full px-3 sm:px-6 lg:px-12 py-10 sm:py-14">
+        {/* glass wrapper */}
+        <div className="rounded-3xl border border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
+          {/* top strip */}
+          {/* <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-border px-4 sm:px-6 py-5">
+            <div className="flex items-center gap-3">
+              <div className="rounded-2xl border border-border bg-surface px-3 py-2 text-primary font-semibold text-sm">
+                HOME4PAWS
+              </div>
+              <p className="text-sm text-muted">
+                Ethical adoption • Verified listings • Community-first
+              </p>
             </div>
 
-            {/* Contact Info */}
-            <div>
-              <h3 className="text-white text-xl font-bold mb-6">Contact Us</h3>
-              <ul className="space-y-4 text-white/80">
-                <li className="flex items-center gap-3 hover:text-primary cursor-pointer transition">
-                  <IoMdCall className="text-xl" /> 0421-99658
+            <span className="inline-flex w-fit items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 text-xs text-muted">
+              <span className="h-1.5 w-1.5 rounded-full bg-gold" />
+              Support shelters & adopters
+            </span>
+          </div> */}
+
+          {/* main content */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 p-4 sm:p-8 lg:p-10">
+            {/* Logo / about */}
+            <div className="min-w-0">
+              <div className=" items-center gap-3">
+                <Logo height={56} width={56} size="xl" />
+
+                <div className="min-w-0"></div>
+              </div>
+
+              <p className="mt-4 text-sm text-muted leading-relaxed">
+                Find your forever friend, connect with shelters, and make the
+                adoption journey organized and transparent.
+              </p>
+
+              {/* mini badges */}
+              <div className="mt-4 flex flex-wrap gap-2">
+                <Badge text="SEO-friendly listings" />
+                <Badge text="Fast browsing" />
+                <Badge text="Verified pets" />
+              </div>
+            </div>
+
+            {/* Contact */}
+            <div className="min-w-0">
+              <h3 className="text-foreground font-semibold text-lg">
+                Contact Us
+              </h3>
+              <ul className="mt-4 space-y-3 text-sm">
+                <li className="flex items-center gap-3 text-muted hover:text-primary transition">
+                  <span className="rounded-xl border border-border bg-surface p-2 text-primary">
+                    <IoMdCall />
+                  </span>
+                  <span className="break-words">0421-99658</span>
                 </li>
 
-                {/* amder web email */}
+                <li className="flex items-center gap-3 text-muted hover:text-primary transition">
+                  <span className="rounded-xl border border-border bg-surface p-2 text-primary">
+                    <SiGmail />
+                  </span>
+                  <span className="break-words">petadd2.web@gmail.com</span>
+                </li>
 
-                <li className="flex items-center gap-3 hover:text-primary cursor-pointer transition">
-                  <SiGmail className="text-xl" /> petadd2.web@gmail.com 
-                </li>          
-                <li className="flex items-center gap-3 hover:text-primary cursor-pointer transition">
-                  <IoLocationSharp className="text-xl" />
-                  Dhaka, Bangladesh
+                <li className="flex items-center gap-3 text-muted hover:text-primary transition">
+                  <span className="rounded-xl border border-border bg-surface p-2 text-primary">
+                    <IoLocationSharp />
+                  </span>
+                  <span className="break-words">Dhaka, Bangladesh</span>
                 </li>
               </ul>
             </div>
 
-            {/* Useful Links */}
-            <div>
-              <h3 className="text-white text-xl font-bold mb-6">
+            {/* Useful links */}
+            <div className="min-w-0">
+              <h3 className="text-foreground font-semibold text-lg">
                 Useful Links
               </h3>
-              <ul className="space-y-4 text-white/80">
-                <Link href="/about">
-                  <li className="hover:text-primary cursor-pointer transition">
+
+              <ul className="mt-4 space-y-3 text-sm">
+                <li>
+                  <Link
+                    href="/about"
+                    className="text-muted hover:text-primary transition"
+                  >
                     About Us
-                  </li>
-                </Link>
-                <Link href="/all-contest">
-                  {" "}
-                  <li className="hover:text-primary cursor-pointer transition">
-                    Explore list
-                  </li>
-                </Link>
-                <Link href="/policy">
-                  <li className="hover:text-primary cursor-pointer transition">
+                  </Link>
+                </li>
+
+                <li>
+                  <Link
+                    href="/list"
+                    className="text-muted hover:text-primary transition"
+                  >
+                    Explore List
+                  </Link>
+                </li>
+
+                <li>
+                  <Link
+                    href="/policy"
+                    className="text-muted hover:text-primary transition"
+                  >
                     Privacy Policy
-                  </li>
-                </Link>
+                  </Link>
+                </li>
               </ul>
             </div>
 
-            {/* Social Links */}
-            <div>
-              <h3 className="text-white text-xl font-bold mb-6">
+            {/* Social */}
+            <div className="min-w-0">
+              <h3 className="text-foreground font-semibold text-lg">
                 Social Contact
               </h3>
-              <ul className="text-white flex flex-col  gap-2">
-                <a
-                  target="_blank" // ← নতুন ট্যাবে খুলবে
-                  rel="noopener noreferrer"
-                  href= "https://www.facebook.com/prithom.roy.94"
-                >
-                  <li className="flex items-center gap-2 hover:underline cursor-pointer">
-                    <FaFacebook />
-                    Facebook
-                  </li>
-                </a>
 
-                <a
-                  target="_blank" // ← নতুন ট্যাবে খুলবে
-                  rel="noopener noreferrer"
+              <div className="mt-4 grid grid-cols-3 gap-3">
+                <SocialIcon
+                  href="https://www.facebook.com/prithom.roy.94"
+                  label="Facebook"
+                >
+                  <FaFacebook />
+                </SocialIcon>
+
+                <SocialIcon
                   href="https://www.instagram.com/_pritom__roy_/"
+                  label="Instagram"
                 >
-                  <li className="flex items-center gap-2 hover:underline cursor-pointer">
-                    <FaInstagram />
-                    Instagram
-                  </li>
-                </a>
+                  <FaInstagram />
+                </SocialIcon>
 
-                <a
-                  target="_blank" // ← নতুন ট্যাবে খুলবে
-                  rel="noopener noreferrer"
+                <SocialIcon
                   href="https://www.linkedin.com/in/pritom-roy-jess/"
+                  label="LinkedIn"
                 >
-                  <li className="flex items-center gap-2 hover:underline cursor-pointer">
-                    <FaLinkedin />
-                    Linkedin
-                  </li>
-                </a>
+                  <FaLinkedin />
+                </SocialIcon>
+              </div>
 
-                {/* <li className="flex items-center gap-2 hover:underline cursor-pointer">
-              twitter
-             
-            </li>
-            <li className="flex items-center gap-2 hover:underline cursor-pointer">
-              <FaWhatsappSquare />
-              Whatsapp
-            </li> */}
-              </ul>
+              <p className="mt-4 text-sm text-muted leading-relaxed">
+                Follow for adoption updates, rescue stories, and community
+                events.
+              </p>
             </div>
           </div>
 
-          {/* Description */}
-          <div className="mt-16 text-center">
-            <p className="text-white/70 text-lg max-w-4xl mx-auto leading-relaxed">
-              Pet Buddy – Your ultimate platform for pet adoption and care. Find your forever friend, connect with local shelters, and give a homeless pet a second chance at life. Built for animal lovers, by animal lovers
-            </p>
+          {/* bottom bar */}
+          <div className="border-t border-border px-4 sm:px-6 py-4">
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <p className="text-xs text-muted">
+                © 2026 Home4Paws. All rights reserved.
+              </p>
+              <p className="text-xs text-muted">
+                Built with{" "}
+                <span className="text-accent font-semibold">Next.js</span> for
+                speed & SEO.
+              </p>
+            </div>
           </div>
-        </div>
 
-        {/* Copyright */}
-        <div className="text-center mt-10 text-white/60 text-sm">
-          <p>Home4Paws © 2026 Contest Hub. All rights reserved.</p>
+          {/* bottom soft highlight */}
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 sm:h-20 bg-gradient-to-t from-accent/10 to-transparent" />
         </div>
       </div>
-
-      {/* Decorative blurred orbs for extra depth */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-20 left-20 w-50 h-50 bg-gold/20 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute bottom-10 right-20 w-50 h-50 bg-gold/20 rounded-full blur-3xl animate-pulse"></div>
-      </div>
-    </footer>;
+    </footer>
+  );
 };
+
+const Badge = ({ text }) => (
+  <span className="inline-flex items-center rounded-full border border-border bg-surface px-3 py-1 text-xs text-muted">
+    <span className="mr-2 h-1.5 w-1.5 rounded-full bg-gold" />
+    {text}
+  </span>
+);
+
+const SocialIcon = ({ href, label, children }) => (
+  <a
+    href={href}
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label={label}
+    className="inline-flex items-center justify-center rounded-2xl border border-border bg-surface p-3 text-primary hover:bg-surface-2 hover:text-accent transition"
+  >
+    <span className="text-xl">{children}</span>
+  </a>
+);
 
 export default Footer;
