@@ -3,12 +3,12 @@
 import Link from "next/link";
 import Image from "next/image";
 import { MapPin, ShieldCheck, PawPrint } from "lucide-react";
-import { FaStar } from "react-icons/fa6";
+import { FaRegStar, FaStar } from "react-icons/fa6";
 
 const PetCard = ({ pet }) => {
   const statusStyle =
     pet.status === "Available"
-      ? "bg-primary/10 text-white"
+      ? "text-foreground"
       : "bg-gold/15 text-foreground";
 
   return (
@@ -28,15 +28,17 @@ const PetCard = ({ pet }) => {
         {/* Status pill */}
         <div className="absolute left-3 top-3">
           <span
-            className={`inline-flex items-center gap-2 bg-white/5 backdrop-blur-sm rounded-full border border-border px-3 py-1 text-xs font-semibold ${statusStyle}`}
+            className={`inline-flex items-center bg-white/5 backdrop-blur-2xl gap-2 rounded-full border border-border px-3 py-1 text-xs font-semibold ${statusStyle}`}
           >
-            <span className="relative inline-block h-3 w-3 rounded-full bg-accent/40">
-  <span className="absolute left-1/2 top-1/2 h-1.5 w-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent" />
-</span>
+            <span
+              className={`relative inline-block h-3 w-3 rounded-full  ${pet.status === "Available" ? "bg-green-600/40" : "bg-accent/40"}`}
+            >
+              <span
+                className={`absolute left-1/2 top-1/2 h-1.5 w-1.5 -translate-x-1/2 -translate-y-1/2 rounded-full ${pet.status === "Available" ? "bg-green-600" : "bg-accent"}`}
+              />
+            </span>
 
-          
-        
-              {pet.status}
+            {pet.status}
           </span>
         </div>
       </div>
@@ -58,9 +60,11 @@ const PetCard = ({ pet }) => {
         </div>
 
         <div className="flex items-center gap-1 mt-1">
-          <FaStar className="-mt-1"/>
-          <p className="font-bold">Donor: <span className="font-normal text-accent">Abc company ltd</span></p>
-
+          <FaRegStar size={15} className="-mt-1 text-primary" />
+          <p className="font-bold">
+            Donor:{" "}
+            <span className="font-normal text-accent">Abc company ltd</span>
+          </p>
         </div>
 
         {/* meta */}

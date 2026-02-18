@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { PETS } from "@/app/data/pets";
+import { LuHandHeart } from "react-icons/lu";
 
 import {
   ArrowLeft,
@@ -36,7 +37,9 @@ const PetDetailsPage = () => {
     return [];
   }, [pet]);
 
+  const amounts = [10, 25, 50];
   const [active, setActive] = useState("");
+  const [selected, setSelected] = useState(null); // number | null
 
   useEffect(() => {
     setActive(gallery[0] || "");
@@ -82,6 +85,25 @@ const PetDetailsPage = () => {
     pet.status === "Available"
       ? "bg-primary/10 text-primary"
       : "bg-gold/15 text-foreground";
+
+  // donate card
+
+  const toggleAmount = (amt) => {
+    setSelected((prev) => (prev === amt ? null : amt));
+  };
+
+  const amountBtnClass = (amt) => {
+    const isActive = selected === amt;
+
+    return [
+      "py-3 px-4 rounded-xl font-bold transition-all border",
+      isActive
+        ? "border-accent bg-accent/10 text-accent border-2"
+        : "border-border hover:border-accent/50",
+    ].join(" ");
+  };
+
+  // =========
 
   return (
     <section className="relative overflow-hidden">
@@ -169,8 +191,8 @@ const PetDetailsPage = () => {
             {/* Gallery */}
             <div className="rounded-3xl border border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-35px_rgba(0,0,0,0.35)] p-4 sm:p-6">
               <div className="grid grid-cols-1 md:grid-cols-12 gap-4">
-                <div className="md:col-span-8">
-                  <div className="relative h-[240px] sm:h-[320px] lg:h-[380px] w-full overflow-hidden rounded-2xl border border-border">
+                <div className="md:col-span-9">
+                  <div className="relative h-[240px] sm:h-[320px] md:h-[360px] lg:h-[380px] w-full overflow-hidden rounded-2xl border border-border">
                     {active ? (
                       <Image
                         src={active}
@@ -190,7 +212,7 @@ const PetDetailsPage = () => {
                   </div>
                 </div>
 
-                <div className="md:col-span-4 grid grid-cols-4 md:grid-cols-1 gap-3">
+                <div className="md:col-span-3 grid grid-cols-3 md:grid-cols-1 gap-3">
                   {gallery.slice(1).map((img) => (
                     <button
                       key={img}
@@ -198,8 +220,8 @@ const PetDetailsPage = () => {
                       onClick={() => setActive(img)}
                       className={`relative overflow-hidden rounded-2xl border transition ${
                         active === img
-                          ? "border-accent ring-2 ring-accent/30"
-                          : "border-border hover:border-accent/60"
+                          ? "border-2 border-accent ring-2 ring-accent/30"
+                          : "border border-border hover:border-accent/60"
                       }`}
                     >
                       <div className="relative h-20 sm:h-24 md:h-[110px] w-full">
@@ -207,8 +229,7 @@ const PetDetailsPage = () => {
                           src={img}
                           alt="thumb"
                           fill
-                          className="object-cover"
-                          sizes="(max-width: 768px) 25vw, 20vw"
+                          className="object-cover h-full w-fit scale-105"
                         />
                       </div>
                     </button>
@@ -354,7 +375,7 @@ const PetDetailsPage = () => {
                     />
                   </Field>
 
-                  <Field
+                  {/* <Field
                     label="Adopter details"
                     icon={<User2 className="h-4 w-4 text-primary" />}
                   >
@@ -363,7 +384,7 @@ const PetDetailsPage = () => {
                       placeholder="Your name"
                       className="w-full bg-transparent outline-none text-sm text-foreground placeholder:text-muted"
                     />
-                  </Field>
+                  </Field> */}
 
                   <button className="mt-1 w-full rounded-xl bg-accent px-5 py-3 text-background font-semibold hover:bg-accent-2 transition">
                     Send Adoption Request
@@ -379,6 +400,73 @@ const PetDetailsPage = () => {
                   </p>
                 </div>
               </div>
+
+              {/* donate */}
+              {/* <section class="p-6 dark:bg-card-dark border border-border rounded-3xl">
+<div class="flex items-center gap-2 mb-4">
+<LuHandHeart size={20} className="text-primary"/>
+<h2 class="text-xl font-bold dark:text-white">Support <span>Anc company</span></h2>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-6 leading-relaxed">
+                        Donate directly to Rajshahi Safe Paws to help cover food, vaccines, and medical care for Oreo and his friends.
+                    </p>
+<div class="grid grid-cols-3 gap-2 mb-6">
+<button class="py-3 px-4 rounded-xl border-2 border-accent bg-accent/10 text-accent font-bold transition-all">$10</button>
+<button class="py-3 px-4 rounded-xl border border-border  hover:border-accent/50 font-bold transition-all">$25</button>
+<button class="py-3 px-4 rounded-xl border border-border  hover:border-accent/50 font-bold transition-all">$50</button>
+</div>
+<button className="mt-1 w-full rounded-xl bg-accent px-5 py-3 text-background font-semibold hover:bg-accent-2 transition">
+                    Donate Now
+                  </button>
+</section>
+ */}
+
+              <section className="p-6 dark:bg-card-dark border border-border rounded-3xl">
+                <div className="flex items-center gap-2 mb-4">
+                  <LuHandHeart size={20} className="text-primary" />
+                  <h2 className="text-xl font-bold dark:text-white">
+                    Support <span>Anc company</span>
+                  </h2>
+                </div>
+
+                <p className="text-sm text-slate-500 dark:text-slate-400 mb-6 leading-relaxed">
+                  Donate directly to Rajshahi Safe Paws to help cover food,
+                  vaccines, and medical care.
+                </p>
+
+                <div className="grid grid-cols-3 gap-2 mb-6">
+                  {amounts.map((amt) => (
+                    <button
+                      key={amt}
+                      type="button"
+                      onClick={() => toggleAmount(amt)}
+                      className={amountBtnClass(amt)}
+                      aria-pressed={selected === amt}
+                    >
+                      ${amt}
+                    </button>
+                  ))}
+                </div>
+
+                <button
+                  type="button"
+                  disabled={selected === null}
+                  className={[
+                    "mt-1 w-full rounded-xl px-5 py-3 font-semibold transition",
+                    selected === null
+                      ? "bg-border text-slate-400 cursor-not-allowed"
+                      : "bg-accent text-background hover:bg-accent-2",
+                  ].join(" ")}
+                  onClick={() => {
+                    if (selected === null) return;
+                    console.log("Donate:", selected);
+                  }}
+                >
+                  {selected === null
+                    ? "Select an amount"
+                    : `Donate $${selected}`}
+                </button>
+              </section>
 
               <div className="rounded-3xl border border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-35px_rgba(0,0,0,0.35)] p-4 sm:p-6">
                 <p className="text-sm font-semibold text-foreground">
