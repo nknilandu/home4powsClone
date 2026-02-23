@@ -1,118 +1,153 @@
-"use client"
-import React from 'react';
-import { User, Lock, Mail } from 'lucide-react';
-import { FaGoogle } from 'react-icons/fa';
+"use client";
+
+import React from "react";
+import { User, Lock } from "lucide-react";
+import { FaGoogle } from "react-icons/fa";
+import Image from "next/image";
+import loginbg from "../../assets/loginbg.png";
+import Logo from "../shared/Logo";
+import Link from "next/link";
 
 const Login = () => {
-    return (
-        <div className="min-h-screen w-full flex bg-background overflow-hidden relative">
-            {/* Background Decorative Shape */}
-            <div className="absolute top-0 left-0 w-full h-full pointer-events-none z-0">
-                <div 
-                    className="absolute -left-[10%] -bottom-[10%] w-[60%] h-[70%] bg-accent rounded-tr-[100%] opacity-90 blur-[2px]"
-                    style={{
-                        clipPath: 'polygon(0% 0%, 100% 100%, 0% 100%)',
-                        // More organic shape
-                        borderRadius: '0 100% 0 0'
-                    }}
-                ></div>
-                {/* Secondary subtle shape for depth */}
-                <div className="absolute -left-[5%] -bottom-[5%] w-[55%] h-[65%] bg-accent-2 rounded-tr-[100%] opacity-40 blur-xl"></div>
-            </div>
+  return (
+    <div className="relative min-h-screen w-full overflow-hidden bg-background">
+      <Link
+        href="/"
+        className="absolute left-4 top-0 z-20 inline-flex items-center gap-2 font-bold text-xl tracking-tight"
+        aria-label="Go to Home"
+      >
+        <Logo height={60} width={60} size="2xl" />
+      </Link>
 
-            {/* Left Side (Visual space for desktop) */}
-            <div className="hidden lg:flex flex-1 items-center justify-center z-10">
-                <div className="text-white p-12 max-w-lg">
-                    <h1 className="text-6xl font-bold mb-4 text-primary tracking-tighter">JOIN THE FAMILY</h1>
-                    <p className="text-xl opacity-90 text-primary font-medium">Find your perfect companion and give them a forever home today.</p>
-                </div>
-            </div>
+      {/* ===== Main Grid (Full height) ===== */}
+      <div className="grid min-h-screen grid-cols-1 lg:grid-cols-2">
+        {/* ================= LEFT SIDE (Image Section) ================= */}
+        <div className="relative hidden lg:block">
+          {/* Background Image */}
+          <Image
+            src={loginbg}
+            alt="Adoption background"
+            fill
+            priority
+            className="object-cover"
+          />
 
-            {/* Right Side (Login Form) */}
-            <div className="flex-1 flex items-center justify-center p-6 z-10">
-                <div className="w-full max-w-md bg-transparent lg:bg-white/5 lg:backdrop-blur-sm lg:p-10 rounded-3xl lg:border lg:border-white/10 transition-all duration-500">
-                    
-                    {/* User Avatar Circle */}
-                    <div className="flex justify-center mb-8">
-                        <div className="w-24 h-24 bg-surface-2 rounded-full flex items-center justify-center border-4 border-white shadow-xl overflow-hidden">
-                           <img 
-                             src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" 
-                             alt="Avatar"
-                             className="w-full h-full object-cover"
-                           />
-                        </div>
-                    </div>
-
-                    <h2 className="text-4xl text-primary text-center mb-8 tracking-tight font-bold">
-                        WELCOME!!
-                    </h2>
-
-                    <form className="space-y-6">
-                        {/* Username Input */}
-                        <div className="relative group">
-                            <label className="text-xs font-bold uppercase tracking-widest text-muted mb-1 block transition-colors group-focus-within:text-accent">
-                                Username
-                            </label>
-                            <div className="flex items-center border-b-2 border-border transition-all duration-300 group-focus-within:border-accent py-2">
-                                <User className="w-5 h-5 text-muted mr-3 group-focus-within:text-accent transition-colors" />
-                                <input 
-                                    type="text" 
-                                    placeholder="Enter your username"
-                                    className="w-full bg-transparent outline-none py-1 font-medium text-foreground placeholder:text-muted/50"
-                                />
-                            </div>
-                        </div>
-
-                        {/* Password Input */}
-                        <div className="relative group">
-                            <label className="text-xs font-bold uppercase tracking-widest text-muted mb-1 block transition-colors group-focus-within:text-accent">
-                                Password
-                            </label>
-                            <div className="flex items-center border-b-2 border-border transition-all duration-300 group-focus-within:border-accent py-2">
-                                <Lock className="w-5 h-5 text-muted mr-3 group-focus-within:text-accent transition-colors" />
-                                <input 
-                                    type="password" 
-                                    placeholder="••••••••"
-                                    className="w-full bg-transparent outline-none py-1 font-medium text-foreground placeholder:text-muted/50"
-                                />
-                            </div>
-                            <div className="text-right mt-2">
-                                <button type="button" className="text-xs font-bold text-muted hover:text-accent transition-colors tracking-tight">
-                                    Forgot Password?
-                                </button>
-                            </div>
-                        </div>
-
-                        {/* Login Button */}
-                        <div className="pt-">
-                            <button className="w-full py-4 bg-accent hover:bg-accent-2 text-white font-black rounded-full shadow-lg shadow-accent/30 transition-all duration-300 transform hover:-translate-y-1 active:scale-95 uppercase tracking-widest">
-                                Login
-                            </button>
-                        </div>
-
-                        <div className="relative flex items-center py-1">
-                            <div className="flex-grow border-t border-border"></div>
-                            <span className="flex-shrink mx-4 text-xs font-bold text-muted uppercase tracking-widest">or</span>
-                            <div className="flex-grow border-t border-border"></div>
-                        </div>
-
-                        {/* Google Login Button */}
-                        <button 
-                            type="button"
-                            className="w-full py-3.5 border-2 border-border hover:border-accent text-foreground font-bold rounded-full flex items-center justify-center gap-3 transition-all duration-300 hover:bg-surface active:scale-95"
-                        >
-                            <FaGoogle className="w-5 h-5 text-accent" />
-                            <span className="uppercase text-sm tracking-wide">Sign in with Google</span>
-                        </button>
-                    </form>
-
-                    <p className="text-center mt-4 text-sm font-medium text-muted">
-                        Don't have an account? <span className="text-accent font-bold cursor-pointer hover:underline">Sign up</span>
-                    </p>
-                </div>
-            </div>
+          {/* ✅ Soft overlay for contrast (optional) */}
+          <div className="absolute inset-0 bg-black/10" />
         </div>
-    );
+
+        {/* ================= RIGHT SIDE (Form Section) ================= */}
+        <div className="flex items-center justify-center px-6 py-12">
+          <div className="w-full max-w-md">
+            <div className="rounded-[2rem] border border-border bg-background/80 backdrop-blur-md shadow-[0_25px_70px_-45px_rgba(0,0,0,0.5)] p-8">
+              {/* Heading */}
+              <div className="text-center">
+                <h2 className="text-3xl font-bold text-foreground">Sign In</h2>
+                <p className="text-sm text-muted mt-2">
+                  Access your account to continue
+                </p>
+              </div>
+
+              {/* Form */}
+              <form className="mt-8 space-y-6">
+                {/* Username */}
+                <Field label="Username" icon={<User className="h-5 w-5" />}>
+                  <input
+                    type="text"
+                    placeholder="Enter your username"
+                    className="w-full bg-transparent outline-none text-sm text-foreground placeholder:text-muted/70"
+                  />
+                </Field>
+
+                {/* Password */}
+                <Field label="Password" icon={<Lock className="h-5 w-5" />}>
+                  <input
+                    type="password"
+                    placeholder="••••••••"
+                    className="w-full bg-transparent outline-none text-sm text-foreground placeholder:text-muted/70"
+                  />
+                </Field>
+
+                <div className="flex justify-end">
+                  <button
+                    type="button"
+                    className="text-xs font-semibold text-muted hover:text-primary transition"
+                  >
+                    Forgot password?
+                  </button>
+                </div>
+
+                {/* Login Button */}
+                <button
+                  type="submit"
+                  className="w-full rounded-xl bg-accent px-5 py-3 text-background font-bold tracking-wide hover:bg-accent-2 transition active:scale-[0.98]"
+                >
+                  LOGIN
+                </button>
+
+                {/* Divider */}
+                <div className="flex items-center">
+                  <div className="flex-1 h-px bg-border" />
+                  <span className="mx-3 text-xs uppercase text-muted font-semibold">
+                    or
+                  </span>
+                  <div className="flex-1 h-px bg-border" />
+                </div>
+
+                {/* Google Button */}
+                <button
+                  type="button"
+                  className="w-full rounded-xl border border-border bg-surface px-5 py-3 text-sm font-semibold text-foreground flex items-center justify-center gap-3 hover:border-primary/50 hover:bg-surface-2 transition"
+                >
+                  <FaGoogle className="h-5 w-5 text-accent" />
+                  Sign in with Google
+                </button>
+              </form>
+
+              {/* Footer Text */}
+              <p className="text-center mt-6 text-sm text-muted">
+                Don’t have an account?{" "}
+                <span className="text-primary font-semibold cursor-pointer hover:underline">
+                  Sign up
+                </span>
+              </p>
+            </div>
+
+            {/* ✅ On mobile, show small image preview (optional) */}
+            <div className="lg:hidden mt-6 rounded-2xl overflow-hidden border border-border bg-surface">
+              <div className="relative h-44 w-full">
+                <Image
+                  src={loginbg}
+                  alt="Login background"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+/* ================= Input Field Component ================= */
+
+const Field = ({ label, icon, children }) => {
+  return (
+    <div className="group">
+      <label className="block text-xs font-bold uppercase tracking-wider text-muted mb-2 group-focus-within:text-primary transition">
+        {label}
+      </label>
+
+      <div className="flex items-center gap-3 rounded-xl border border-border bg-surface px-4 py-3 transition group-focus-within:border-primary/60 group-focus-within:bg-surface-2">
+        <span className="text-muted group-focus-within:text-primary transition">
+          {icon}
+        </span>
+        {children}
+      </div>
+    </div>
+  );
 };
 
 export default Login;
