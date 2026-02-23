@@ -4,26 +4,32 @@ import React from "react";
 import { User, Lock } from "lucide-react";
 import { FaGoogle } from "react-icons/fa";
 import Image from "next/image";
-import loginbg from "../../assets/loginbg.png";
+import loginbg from "../../assets/loginbg3.png";
 import Logo from "../shared/Logo";
 import Link from "next/link";
 
 const Login = () => {
   return (
-    <div className="relative min-h-screen w-full overflow-hidden bg-background">
+    <div className="relative min-h-screen w-full overflow-hidden  flex justify-center items-center p-5">
       <Link
         href="/"
-        className="absolute left-4 top-0 z-20 inline-flex items-center gap-2 font-bold text-xl tracking-tight"
+        className="absolute left-5 top-5 lg:top-0 z-20 inline-flex items-center gap-2 font-bold text-xl tracking-tight"
         aria-label="Go to Home"
       >
         <Logo height={60} width={60} size="2xl" />
       </Link>
 
-      {/* ===== Main Grid (Full height) ===== */}
-      <div className="grid min-h-screen grid-cols-1 lg:grid-cols-2">
-        {/* ================= LEFT SIDE (Image Section) ================= */}
-        <div className="relative hidden lg:block">
-          {/* Background Image */}
+      
+
+        {/* ================= RIGHT SIDE (Form Section) ================= */}
+        <div className="w-full h-fit max-w-5xl mx-auto rounded-[2rem] border border-border bg-background/80 backdrop-blur-md shadow-[0_25px_70px_-45px_rgba(0,0,0,0.5)] overflow-hidden">
+  {/* content padding responsive */}
+  <div className="p-5 sm:p-8">
+    {/* layout: column on mobile, row on lg */}
+    <div className="flex flex-col lg:flex-row gap-6 lg:gap-8">
+      {/* LEFT IMAGE (hidden on mobile, shown on lg) */}
+      <div className="hidden lg:block lg:w-1/2">
+        <div className="relative h-[520px] w-full overflow-hidden rounded-2xl border border-border bg-border/10">
           <Image
             src={loginbg}
             alt="Adoption background"
@@ -31,103 +37,97 @@ const Login = () => {
             priority
             className="object-cover"
           />
-
-          {/* ✅ Soft overlay for contrast (optional) */}
-          <div className="absolute inset-0 bg-black/10" />
         </div>
+      </div>
 
-        {/* ================= RIGHT SIDE (Form Section) ================= */}
-        <div className="flex items-center justify-center px-6 py-12">
-          <div className="w-full max-w-md">
-            <div className="rounded-[2rem] border border-border bg-background/80 backdrop-blur-md shadow-[0_25px_70px_-45px_rgba(0,0,0,0.5)] p-8">
-              {/* Heading */}
-              <div className="text-center">
-                <h2 className="text-3xl font-bold text-foreground">Sign In</h2>
-                <p className="text-sm text-muted mt-2">
-                  Access your account to continue
-                </p>
-              </div>
+      {/* RIGHT FORM */}
+      <div className="w-full lg:w-1/2">
+        <div className="w-full max-w-md mx-auto">
+          {/* Heading */}
+          <div className="text-center">
+            <h2 className="text-3xl font-bold text-foreground mt-10 lg:mt-2">Sign In</h2>
+            <p className="mt-2 text-sm text-muted">
+              Access your account to continue
+            </p>
+          </div>
 
-              {/* Form */}
-              <form className="mt-8 space-y-6">
-                {/* Username */}
-                <Field label="Username" icon={<User className="h-5 w-5" />}>
-                  <input
-                    type="text"
-                    placeholder="Enter your username"
-                    className="w-full bg-transparent outline-none text-sm text-foreground placeholder:text-muted/70"
-                  />
-                </Field>
+          {/* Form */}
+          <form className="mt-8 space-y-6">
+            <Field label="Username" icon={<User className="h-5 w-5" />}>
+              <input
+                type="text"
+                placeholder="Enter your username"
+                className="w-full bg-transparent outline-none text-sm text-foreground placeholder:text-muted/70"
+              />
+            </Field>
 
-                {/* Password */}
-                <Field label="Password" icon={<Lock className="h-5 w-5" />}>
-                  <input
-                    type="password"
-                    placeholder="••••••••"
-                    className="w-full bg-transparent outline-none text-sm text-foreground placeholder:text-muted/70"
-                  />
-                </Field>
+            <Field label="Password" icon={<Lock className="h-5 w-5" />}>
+              <input
+                type="password"
+                placeholder="Enter your password"
+                className="w-full bg-transparent outline-none text-sm text-foreground placeholder:text-muted/70"
+              />
+            </Field>
 
-                <div className="flex justify-end">
-                  <button
-                    type="button"
-                    className="text-xs font-semibold text-muted hover:text-primary transition"
-                  >
-                    Forgot password?
-                  </button>
-                </div>
-
-                {/* Login Button */}
-                <button
-                  type="submit"
-                  className="w-full rounded-xl bg-accent px-5 py-3 text-background font-bold tracking-wide hover:bg-accent-2 transition active:scale-[0.98]"
-                >
-                  LOGIN
-                </button>
-
-                {/* Divider */}
-                <div className="flex items-center">
-                  <div className="flex-1 h-px bg-border" />
-                  <span className="mx-3 text-xs uppercase text-muted font-semibold">
-                    or
-                  </span>
-                  <div className="flex-1 h-px bg-border" />
-                </div>
-
-                {/* Google Button */}
-                <button
-                  type="button"
-                  className="w-full rounded-xl border border-border bg-surface px-5 py-3 text-sm font-semibold text-foreground flex items-center justify-center gap-3 hover:border-primary/50 hover:bg-surface-2 transition"
-                >
-                  <FaGoogle className="h-5 w-5 text-accent" />
-                  Sign in with Google
-                </button>
-              </form>
-
-              {/* Footer Text */}
-              <p className="text-center mt-6 text-sm text-muted">
-                Don’t have an account?{" "}
-                <span className="text-primary font-semibold cursor-pointer hover:underline">
-                  Sign up
-                </span>
-              </p>
+            <div className="flex justify-end">
+              <button
+                type="button"
+                className="text-xs font-semibold text-muted hover:text-primary transition"
+              >
+                Forgot password?
+              </button>
             </div>
 
-            {/* ✅ On mobile, show small image preview (optional) */}
-            <div className="lg:hidden mt-6 rounded-2xl overflow-hidden border border-border bg-surface">
-              <div className="relative h-44 w-full">
-                <Image
-                  src={loginbg}
-                  alt="Login background"
-                  fill
-                  className="object-cover"
-                />
-              </div>
+            <button
+              type="submit"
+              className="w-full rounded-xl bg-accent px-5 py-3 font-bold tracking-wide text-background transition hover:bg-accent-2 active:scale-[0.98]"
+            >
+              LOGIN
+            </button>
+
+            <div className="flex items-center">
+              <div className="h-px flex-1 bg-border" />
+              <span className="mx-3 text-xs font-semibold uppercase text-muted">
+                or
+              </span>
+              <div className="h-px flex-1 bg-border" />
+            </div>
+
+            <button
+              type="button"
+              className="flex w-full items-center justify-center gap-3 rounded-xl border border-border bg-surface px-5 py-3 text-sm font-semibold text-foreground transition hover:border-primary/50 hover:bg-surface-2"
+            >
+              <FaGoogle className="h-5 w-5 text-accent" />
+              Sign in with Google
+            </button>
+          </form>
+
+          <p className="mt-6 text-center text-sm text-muted">
+            Don’t have an account?{" "}
+            <span className="cursor-pointer font-semibold text-primary hover:underline">
+              Sign up
+            </span>
+          </p>
+
+          {/* mobile image preview */}
+          <div className="lg:hidden mt-6 overflow-hidden rounded-2xl border border-border bg-surface">
+            <div className="relative h-44 w-full">
+              <Image src={loginbg} alt="Login background" fill className="object-cover" />
             </div>
           </div>
         </div>
       </div>
     </div>
+
+    {/* footer */}
+    <p className="mt-8 text-center text-xs text-muted">
+      Home4Pows | @ all copyright reserved
+    </p>
+  </div>
+</div>
+        
+      </div>
+    // </div>
   );
 };
 
