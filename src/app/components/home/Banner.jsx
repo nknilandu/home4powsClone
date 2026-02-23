@@ -61,7 +61,6 @@ const Banner = () => {
 
   return (
     <section className="relative overflow-hidden">
-
       <div className="relative mx-auto pt-6">
         <div className="rounded-3xl border border-border bg-background/40 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
           <Swiper
@@ -86,7 +85,7 @@ const Banner = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-background/55 via-transparent to-transparent" />
 
                   <div className="relative h-full">
-                    <div className="px-4 sm:px-8 lg:px-12 py-8 sm:py-10 lg:py-12 h-full flex items-center">
+                    <div className="sm:px-8  py-8 sm:py-10 lg:py-12 h-full flex items-center">
                       <div className="flex flex-col justify-center gap-3 sm:gap-4 min-w-0 max-w-2xl">
                         <span className="inline-flex w-fit items-center gap-2 rounded-full border border-border bg-surface/90 px-3 py-1 text-[11px] sm:text-xs text-foreground/80">
                           <span className="h-1.5 w-1.5 rounded-full bg-gold" />

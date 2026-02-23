@@ -10,46 +10,28 @@ import Logo from "./Logo";
 
 const Footer = () => {
   return (
-    <footer className="relative overflow-hidden">
-      
+    <footer className="relative w-full overflow-hidden">
+      {/* background accents */}
+      <div className="pointer-events-none absolute inset-0">
+        <div className="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-accent/15 blur-3xl" />
+        <div className="absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-primary/15 blur-3xl" />
+      </div>
 
-      <div className="relative ">
-        {/* glass wrapper */}
-        <div className=" border-t border-border bg-background/50 backdrop-blur-lg shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)] overflow-hidden">
-          {/* top strip */}
-          {/* <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-border px-4 sm:px-6 py-5">
-            <div className="flex items-center gap-3">
-              <div className="rounded-2xl border border-border bg-surface px-3 py-2 text-primary font-semibold text-sm">
-                HOME4PAWS
-              </div>
-              <p className="text-sm text-muted">
-                Ethical adoption • Verified listings • Community-first
-              </p>
-            </div>
-
-            <span className="inline-flex w-fit items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 text-xs text-muted">
-              <span className="h-1.5 w-1.5 rounded-full bg-gold" />
-              Support shelters & adopters
-            </span>
-          </div> */}
-
-          <div className="max-w-7xl mx-auto ">
-                      {/* main content */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 p-4 sm:p-8 lg:p-10">
+      {/* Full width wrapper */}
+      <div className="relative w-full">
+        {/* glass wrapper full width */}
+        <div className="w-full border-t border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-30px_rgba(0,0,0,0.35)]">
+          {/* main content */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-4 sm:px-10 lg:px-20 py-12">
             {/* Logo / about */}
             <div className="min-w-0">
-              <div className=" items-center gap-3">
-                <Logo height={56} width={56} size="xl" />
-
-                <div className="min-w-0"></div>
-              </div>
+              <Logo height={56} width={56} size="xl" />
 
               <p className="mt-4 text-sm text-muted leading-relaxed">
                 Find your forever friend, connect with shelters, and make the
                 adoption journey organized and transparent.
               </p>
 
-              {/* mini badges */}
               <div className="mt-4 flex flex-wrap gap-2">
                 <Badge text="SEO-friendly listings" />
                 <Badge text="Fast browsing" />
@@ -115,8 +97,6 @@ const Footer = () => {
               </ul>
             </div>
 
-
-
             {/* Social */}
             <div className="min-w-0 flex flex-col justify-center">
               <h3 className="text-foreground font-semibold text-lg">
@@ -154,7 +134,7 @@ const Footer = () => {
           </div>
 
           {/* bottom bar */}
-          <div className="border-t  border-border px-10 sm:px-6 py-4">
+          <div className="border-t border-border px-4 sm:px-10 lg:px-20 py-5">
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
               <p className="text-xs text-muted">
                 © 2026 Home4Paws. All rights reserved.
@@ -167,12 +147,9 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* bottom soft highlight */}
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 sm:h-20 bg-gradient-to-t from-accent/10 to-transparent" />
-       
-          </div>
-
- </div>
+          {/* bottom glow */}
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-accent/10 to-transparent" />
+        </div>
       </div>
     </footer>
   );

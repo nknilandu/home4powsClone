@@ -1,7 +1,6 @@
 import React from "react";
 import { HiOutlineMailOpen } from "react-icons/hi";
 
-
 const JoinCommunity = () => {
   return (
     <div>
@@ -21,7 +20,7 @@ const JoinCommunity = () => {
                 Get notified about new arrivals, upcoming adoption events, and
                 heartwarming success stories directly in your inbox.
               </p>
-              <form classNameName="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+              <form className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
                 <input
                   className="flex-grow px-6 py-4 bg-background-dark/50 border border-border rounded-xl focus:ring-2 focus:ring-accent focus:outline-none text-white text-sm"
                   placeholder="Enter your email address"

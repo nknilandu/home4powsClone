@@ -1,3 +1,4 @@
+// src/app/(mainLayout)/pets/[slug]/pets.jsx
 "use client";
 
 import React, { useMemo, useEffect, useState } from "react";
@@ -23,13 +24,17 @@ import {
 
 const PetDetailsPage = () => {
   const params = useParams();
+
+  // ✅ dynamic route: /pets/[slug]  -> params.slug
   const id = params?.slug;
 
+  // ✅ pick only that pet from pets.js
   const pet = useMemo(() => {
     if (!id) return null;
-    return PETS.find((p) => p.id === id) || null;
+    return PETS.find((p) => String(p.id) === String(id)) || null;
   }, [id]);
 
+  // ✅ safe gallery list (supports both images[] and image)
   const gallery = useMemo(() => {
     if (!pet) return [];
     if (Array.isArray(pet.images) && pet.images.length) return pet.images;
@@ -41,9 +46,11 @@ const PetDetailsPage = () => {
   const [active, setActive] = useState("");
   const [selected, setSelected] = useState(null); // number | null
 
+  // ✅ set default active image when gallery changes
   useEffect(() => {
-    setActive(gallery[0] || "");
-  }, [id, gallery]);
+    if (gallery.length) setActive(gallery[0]);
+    else setActive("");
+  }, [gallery]);
 
   // ✅ handle invalid id
   if (!pet) {
@@ -136,6 +143,7 @@ const PetDetailsPage = () => {
 
         <div className="mt-4 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6">
           <div className="lg:col-span-8 space-y-5">
+            {/* Title */}
             <div className="rounded-3xl border border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-35px_rgba(0,0,0,0.35)] p-4 sm:p-6">
               <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
                 <div className="min-w-0">
@@ -202,7 +210,11 @@ const PetDetailsPage = () => {
                         sizes="(max-width: 768px) 100vw, 65vw"
                         priority
                       />
-                    ) : null}
+                    ) : (
+                      <div className="h-full w-full flex items-center justify-center text-sm text-muted">
+                        No image available
+                      </div>
+                    )}
 
                     <div className="absolute inset-0 bg-gradient-to-t from-background/55 via-transparent to-transparent" />
                     <div className="absolute left-3 bottom-3 inline-flex items-center gap-2 rounded-full border border-border bg-background/70 px-3 py-1 text-xs text-foreground">
@@ -542,7 +554,7 @@ const PetDetailsPage = () => {
   );
 };
 
-/* --- UI bits (same as yours) --- */
+/* --- UI bits --- */
 
 const Card = ({ title, icon, children }) => (
   <div className="rounded-3xl border border-border bg-background/70 backdrop-blur-md shadow-[0_20px_60px_-35px_rgba(0,0,0,0.35)] p-4 sm:p-6">

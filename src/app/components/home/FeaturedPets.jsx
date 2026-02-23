@@ -13,7 +13,6 @@ const FeaturedPets = () => {
 
   return (
     <section className="relative overflow-hidden">
-     
       <div className="relative mt-10 mb-5">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
           <div>
@@ -29,16 +28,12 @@ const FeaturedPets = () => {
           </div>
 
           <div className="mt-8 flex justify-end">
-          <Link href="/view-all-pets">
-            <button className="inline-flex items-center gap-2 rounded-xl border border-border bg-surface px-5 py-3 text-foreground font-semibold hover:bg-surface-2 transition">
-              View More <CircleChevronRight className="h-5 w-5 text-accent" />
-            </button>
-          </Link>
-        </div>
-
-
-
-
+            <Link href="/view-all-pets">
+              <button className="inline-flex items-center gap-2 rounded-xl border border-border bg-surface px-5 py-3 text-foreground font-semibold hover:bg-surface-2 transition">
+                View More <CircleChevronRight className="h-5 w-5 text-accent" />
+              </button>
+            </Link>
+          </div>
         </div>
 
         <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -46,7 +41,6 @@ const FeaturedPets = () => {
             <PetCard key={pet.id} pet={pet} />
           ))}
         </div>
-        
       </div>
     </section>
   );
