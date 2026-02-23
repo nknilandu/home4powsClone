@@ -17,7 +17,6 @@ import UpcomingEvent from "../components/home/UpcomingEvent";
 const HomePage = () => {
   return (
     <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
-      {/* <div>HomePage</div> */}
       <Banner></Banner>
       <FeaturedPets></FeaturedPets>
       <WhyAdopPets></WhyAdopPets>
