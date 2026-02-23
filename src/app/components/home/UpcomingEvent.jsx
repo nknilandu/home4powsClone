@@ -3,7 +3,7 @@ import React from "react";
 
 const UpcomingEvent = () => {
   return (
-    <div classNameName="">
+    <div>
 
 
       {/* ============================= */}
@@ -32,8 +32,8 @@ const UpcomingEvent = () => {
 
           {/* card */}
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 px-7 pt-8">
-            <div className="border border-border rounded-3xl glass-card p-6 flex gap-6 hover:border-primary/50 transition-colors cursor-pointer group">
-              <div className="flex-shrink-0 w-16 h-20 bg-background-dark rounded-xl flex flex-col items-center justify-center border border-border-dark group-hover:border-primary/30 transition-colors">
+            <div className="border border-border rounded-3xl glass-card p-6 flex gap-6 hover:border-primary/50 cursor-pointer group bg-surface hover:bg-surface-2 transition-all">
+              <div className="flex-shrink-0 w-16 h-20 bg-background-dark rounded-xl flex flex-col items-center justify-center border border-border group-hover:border-primary/30 transition-colors">
                 <span className="text-primary font-bold text-xl leading-none">
                   15
                 </span>
@@ -59,8 +59,8 @@ const UpcomingEvent = () => {
                 </p>
               </div>
             </div>
-            <div className="border border-border rounded-3xl glass-card p-6 flex gap-6 hover:border-primary/50 transition-colors cursor-pointer group">
-              <div className="flex-shrink-0 w-16 h-20 bg-background-dark rounded-xl flex flex-col items-center justify-center border border-border-dark group-hover:border-primary/30 transition-colors">
+            <div className="border border-border rounded-3xl glass-card p-6 flex gap-6 hover:border-border cursor-pointer group bg-surface hover:bg-surface-2 transition-all">
+              <div className="flex-shrink-0 w-16 h-20 bg-background-dark rounded-xl flex flex-col items-center justify-center border border-border group group-hover:border-primary/30 bg-surface hover:bg-surface-2 transition-all ">
                 <span className="text-primary font-bold text-xl leading-none">
                   22
                 </span>
@@ -86,8 +86,8 @@ const UpcomingEvent = () => {
                 </p>
               </div>
             </div>
-            <div className="border border-border rounded-3xl glass-card p-6 flex gap-6 hover:border-primary/50 transition-colors cursor-pointer group">
-              <div className="flex-shrink-0 w-16 h-20 bg-background-dark rounded-xl flex flex-col items-center justify-center border border-border-dark group-hover:border-primary/30 transition-colors">
+            <div className="border border-border rounded-3xl glass-card p-6 flex gap-6 hover:border-primary/50 cursor-pointer group bg-surface hover:bg-surface-2 transition-all">
+              <div className="flex-shrink-0 w-16 h-20 rounded-xl flex flex-col items-center justify-center border border-border group-hover:border-primary/30 bg-surface hover:bg-surface-2 transition-all">
                 <span className="text-primary font-bold text-xl leading-none">
                   05
                 </span>
