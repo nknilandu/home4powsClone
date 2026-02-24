@@ -107,9 +107,11 @@ const Login = () => {
 
                 <p className="mt-6 text-center text-sm text-muted">
                   Don’t have an account?{" "}
-                  <span className="cursor-pointer font-semibold text-primary hover:underline">
-                    Sign up
-                  </span>
+                  <Link href="/register">
+                    <span className="cursor-pointer font-semibold text-primary hover:underline">
+                      Sign up
+                    </span>
+                  </Link>
                 </p>
 
                 {/* mobile image preview */}
