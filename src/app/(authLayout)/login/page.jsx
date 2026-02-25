@@ -1,9 +1,7 @@
 // import Register from "../components/Auth/Login";
 
-import Register from "@/app/components/Auth/Register";
-
-// import Register from "@/app/components/Auth/Register";
+import Login from "@/app/components/Auth/Login";
 
 export default function LoginPage() {
-  return <Register />;
+  return <Login />;
 }
